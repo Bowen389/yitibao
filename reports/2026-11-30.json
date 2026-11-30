@@ -5,9 +5,7 @@
   "scoring_version": "v1",
   "sources": {
     "zonghe": [],
-    "top": [
-      "lh 为暂定结果"
-    ],
+    "top": [],
     "s9-duoyinzi": [
       "B0 缺失或异常",
       "K3 缺失或异常",
@@ -17,6 +15,86 @@
   },
   "boards": {
     "pending": [
+      {
+        "code": "688195",
+        "name": "腾景科技",
+        "score": 89,
+        "pending": true,
+        "families": {
+          "机构": 79,
+          "S9股票": 61
+        },
+        "bonus": 10,
+        "evidence": [
+          {
+            "code": "688195",
+            "name": "腾景科技",
+            "family": "机构",
+            "points": 79,
+            "pending": true,
+            "rank": null,
+            "source": "top/lh",
+            "route": null,
+            "detail": {
+              "qualifying_amount_yuan": 88701778.65,
+              "volume_ratio_20": 2.0413240453485444,
+              "volume_tag": "符合量价"
+            }
+          },
+          {
+            "code": "688195",
+            "name": "腾景科技",
+            "family": "S9股票",
+            "points": 71,
+            "pending": false,
+            "rank": 3,
+            "source": "s9-duoyinzi/champion",
+            "route": null,
+            "detail": {
+              "score": 11.80799677855468
+            }
+          },
+          {
+            "code": "688195",
+            "name": "腾景科技",
+            "family": "S9股票",
+            "points": 61,
+            "pending": true,
+            "rank": 9,
+            "source": "s9-duoyinzi/balanced",
+            "route": null,
+            "detail": {
+              "score": 10.27855623695294
+            }
+          },
+          {
+            "code": "688195",
+            "name": "腾景科技",
+            "family": "S9股票",
+            "points": 61,
+            "pending": false,
+            "rank": 6,
+            "source": "s9-duoyinzi/runner",
+            "route": null,
+            "detail": {
+              "score": 14.438914726679021
+            }
+          },
+          {
+            "code": "688195",
+            "name": "腾景科技",
+            "family": "S9股票",
+            "points": 61,
+            "pending": true,
+            "rank": 9,
+            "source": "s9-duoyinzi/original",
+            "route": null,
+            "detail": {
+              "score": 10.27855623695294
+            }
+          }
+        ]
+      },
       {
         "code": "603179",
         "name": "新泉股份",
@@ -178,6 +256,33 @@
             "route": null,
             "detail": {
               "score": 13.229261498977174
+            }
+          }
+        ]
+      },
+      {
+        "code": "603666",
+        "name": "亿嘉和",
+        "score": 79,
+        "pending": true,
+        "families": {
+          "机构": 79
+        },
+        "bonus": 0,
+        "evidence": [
+          {
+            "code": "603666",
+            "name": "亿嘉和",
+            "family": "机构",
+            "points": 79,
+            "pending": true,
+            "rank": null,
+            "source": "top/lh",
+            "route": null,
+            "detail": {
+              "qualifying_amount_yuan": 38201093.95,
+              "volume_ratio_20": 1.8742144866617934,
+              "volume_tag": "符合量价"
             }
           }
         ]
@@ -725,7 +830,7 @@
             "source": "s9-duoyinzi/champion",
             "route": null,
             "detail": {
-              "score": 8.319994715323915
+              "score": 8.319994715323919
             }
           },
           {
@@ -738,7 +843,7 @@
             "source": "s9-duoyinzi/balanced",
             "route": null,
             "detail": {
-              "score": 14.488498296593578
+              "score": 14.488498296593582
             }
           },
           {
@@ -751,7 +856,7 @@
             "source": "s9-duoyinzi/runner",
             "route": null,
             "detail": {
-              "score": 15.938002287012196
+              "score": 15.9380022870122
             }
           },
           {
@@ -764,7 +869,7 @@
             "source": "s9-duoyinzi/original",
             "route": null,
             "detail": {
-              "score": 14.488498296593578
+              "score": 14.488498296593582
             }
           },
           {
@@ -2488,85 +2593,6 @@
         ]
       },
       {
-        "code": "688195",
-        "name": "腾景科技",
-        "score": 61,
-        "pending": true,
-        "families": {
-          "S9股票": 61
-        },
-        "bonus": 0,
-        "evidence": [
-          {
-            "code": "688195",
-            "name": "腾景科技",
-            "family": "机构",
-            "points": 79,
-            "pending": false,
-            "rank": null,
-            "source": "top/lh",
-            "route": null,
-            "detail": {
-              "qualifying_amount_yuan": 88701778.65,
-              "volume_ratio_20": 2.0413240453485444,
-              "volume_tag": "符合量价"
-            }
-          },
-          {
-            "code": "688195",
-            "name": "腾景科技",
-            "family": "S9股票",
-            "points": 71,
-            "pending": false,
-            "rank": 3,
-            "source": "s9-duoyinzi/champion",
-            "route": null,
-            "detail": {
-              "score": 11.80799677855468
-            }
-          },
-          {
-            "code": "688195",
-            "name": "腾景科技",
-            "family": "S9股票",
-            "points": 61,
-            "pending": true,
-            "rank": 9,
-            "source": "s9-duoyinzi/balanced",
-            "route": null,
-            "detail": {
-              "score": 10.27855623695294
-            }
-          },
-          {
-            "code": "688195",
-            "name": "腾景科技",
-            "family": "S9股票",
-            "points": 61,
-            "pending": false,
-            "rank": 6,
-            "source": "s9-duoyinzi/runner",
-            "route": null,
-            "detail": {
-              "score": 14.438914726679021
-            }
-          },
-          {
-            "code": "688195",
-            "name": "腾景科技",
-            "family": "S9股票",
-            "points": 61,
-            "pending": true,
-            "rank": 9,
-            "source": "s9-duoyinzi/original",
-            "route": null,
-            "detail": {
-              "score": 10.27855623695294
-            }
-          }
-        ]
-      },
-      {
         "code": "688629",
         "name": "华丰科技",
         "score": 61,
@@ -3470,33 +3496,6 @@
     ],
     "watch": [
       {
-        "code": "603666",
-        "name": "亿嘉和",
-        "score": 79,
-        "pending": false,
-        "families": {
-          "机构": 79
-        },
-        "bonus": 0,
-        "evidence": [
-          {
-            "code": "603666",
-            "name": "亿嘉和",
-            "family": "机构",
-            "points": 79,
-            "pending": false,
-            "rank": null,
-            "source": "top/lh",
-            "route": null,
-            "detail": {
-              "qualifying_amount_yuan": 38201093.95,
-              "volume_ratio_20": 1.8742144866617934,
-              "volume_tag": "符合量价"
-            }
-          }
-        ]
-      },
-      {
         "code": "600186",
         "name": "莲花控股",
         "score": 72,
@@ -3717,7 +3716,7 @@
             "source": "s9-duoyinzi/champion",
             "route": null,
             "detail": {
-              "score": 9.070075225505768
+              "score": 9.070075225505764
             }
           },
           {
@@ -3730,7 +3729,7 @@
             "source": "s9-duoyinzi/runner",
             "route": null,
             "detail": {
-              "score": 10.951604174852298
+              "score": 10.951604174852294
             }
           }
         ]
