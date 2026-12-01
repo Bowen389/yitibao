@@ -1,6 +1,6 @@
-# 2026-11-30 一体包候选评分
+# 2026-12-01 一体包候选评分
 
-次一交易日 **2026-12-01** · **部分汇总** · 评分 v1。
+次一交易日 **2026-12-02** · **部分汇总** · 评分 v1。
 
 - zonghe · 已读取同日结果
 - top · 已读取同日结果
@@ -12,30 +12,31 @@
 
 | 排名 | 代码 | 名称 | 综合分 | 分数拆解 | 信号来源 | 开盘复核 |
 |---:|---|---|---:|---|---|---|
-| 1 | 688195 | 腾景科技 | 89 | 机构 79、S9股票 61，共振 +10 | top/lh、s9-duoyinzi/champion #3（观察）、s9-duoyinzi/balanced #9、s9-duoyinzi/runner #6（观察）、s9-duoyinzi/original #9 | 复核停牌及开盘涨跌停；复核上游对应版本的开盘执行条件 |
-| 2 | 603179 | 新泉股份 | 82 | P2 61、BF/G3 72，共振 +10 | zonghe/P2、top/bf #1 | 开盘缺口 (−5%, −2%]，按缺口选首位；开盘按 BF、G3 原顺位和条件复核 |
-| 3 | 600839 | 四川长虹 | 81 | 趋势 58、S9股票 71，共振 +10 | zonghe/S2_1 #4（观察）、zonghe/S2_2 #4（观察）、zonghe/S2_3 #4（观察）、zonghe/S2_4 #4（观察）、top/v3 #6、s9-duoyinzi/champion #4（观察）、s9-duoyinzi/balanced #3、s9-duoyinzi/runner #4（观察）、s9-duoyinzi/original #3 | 复核对应策略的开盘缺口及正式名额；复核上游对应版本的开盘执行条件 |
-| 4 | 603666 | 亿嘉和 | 79 | 机构 79 | top/lh | 复核停牌及开盘涨跌停 |
-| 5 | 600797 | 浙大网新 | 76 | 趋势 76 | zonghe/S2_1 #1（观察）、zonghe/S2_2 #1、zonghe/S2_3 #1（观察）、zonghe/S2_4 #1（观察） | 复核对应策略的开盘缺口及正式名额 |
-| 6 | 300339 | 润和软件 | 75 | S9股票 75 | s9-duoyinzi/champion #1（观察）、s9-duoyinzi/balanced #1、s9-duoyinzi/runner #1（观察）、s9-duoyinzi/original #1、s9-duoyinzi/wild #1（观察） | 复核上游对应版本的开盘执行条件 |
-| 7 | 000410 | 沈阳机床 | 74 | P2 61、趋势 64，共振 +10 | zonghe/P2、top/v3 #5 | 开盘缺口 (−5%, −2%]，按缺口选首位；复核对应策略的开盘缺口及正式名额 |
-| 8 | 002242 | 九阳股份 | 74 | P2 61、趋势 64，共振 +10 | zonghe/P2、top/v3 #4 | 开盘缺口 (−5%, −2%]，按缺口选首位；复核对应策略的开盘缺口及正式名额 |
-| 9 | 002651 | 利君股份 | 72 | 趋势 72 | top/v3 #1 | 复核对应策略的开盘缺口及正式名额 |
-| 10 | 000676 | 智度股份 | 71 | P2 61、趋势 58，共振 +10 | zonghe/P2、top/v3 #19 | 开盘缺口 (−5%, −2%]，按缺口选首位；复核对应策略的开盘缺口及正式名额 |
+| 1 | 002261 | 拓维信息 | 95 | HGB 65、趋势 68、S9股票 75，共振 +20 | zonghe/S2_1 #4（观察）、zonghe/S2_2 #4（观察）、zonghe/S2_3 #1（观察）、zonghe/S2_4 #4（观察）、zonghe/HGB #3、top/v3 #3、s9-duoyinzi/champion #1（观察）、s9-duoyinzi/balanced #1、s9-duoyinzi/runner #1（观察）、s9-duoyinzi/original #1、s9-duoyinzi/wild #1（观察） | Top3 复核开盘可成交性；复核对应策略的开盘缺口及正式名额；复核上游对应版本的开盘执行条件 |
+| 2 | 600259 | 中稀有色 | 89 | P2 61、机构 79，共振 +10 | zonghe/P2、top/lh | 开盘缺口 (−5%, −2%]，按缺口选首位；复核停牌及开盘涨跌停 |
+| 3 | 603009 | 北特科技 | 86 | 趋势 76、HGB 65，共振 +10 | zonghe/S2_1 #1（观察）、zonghe/S2_2 #1、zonghe/S2_3 #3（观察）、zonghe/S2_4 #1（观察）、zonghe/HGB #2、top/v3 #1 | 复核对应策略的开盘缺口及正式名额；Top3 复核开盘可成交性 |
+| 4 | 000823 | 超声电子 | 82 | 机构 82 | top/lh | 复核停牌及开盘涨跌停 |
+| 5 | 600186 | 莲花控股 | 82 | 机构 82 | top/lh | 复核停牌及开盘涨跌停 |
+| 6 | 000002 | 万科A | 81 | P2 61、趋势 58、S9股票 61，共振 +20 | zonghe/P2、top/v3 #11、s9-duoyinzi/champion #18（观察）、s9-duoyinzi/balanced #18、s9-duoyinzi/runner #16（观察）、s9-duoyinzi/original #18 | 开盘缺口 (−5%, −2%]，按缺口选首位；复核对应策略的开盘缺口及正式名额；复核上游对应版本的开盘执行条件 |
+| 7 | 600111 | 北方稀土 | 81 | P2 61、趋势 58、S9股票 61，共振 +20 | zonghe/P2、top/v3 #12、s9-duoyinzi/champion #6（观察）、s9-duoyinzi/balanced #14、s9-duoyinzi/runner #12（观察）、s9-duoyinzi/original #14 | 开盘缺口 (−5%, −2%]，按缺口选首位；复核对应策略的开盘缺口及正式名额；复核上游对应版本的开盘执行条件 |
+| 8 | 600410 | 华胜天成 | 81 | 趋势 64、S9股票 71，共振 +10 | top/v3 #5、s9-duoyinzi/champion #5（观察）、s9-duoyinzi/balanced #2、s9-duoyinzi/runner #5（观察）、s9-duoyinzi/original #2 | 复核对应策略的开盘缺口及正式名额；复核上游对应版本的开盘执行条件 |
+| 9 | 000158 | 常山北明 | 79 | HGB 69、S9股票 67，共振 +10 | zonghe/HGB #1、s9-duoyinzi/champion #16（观察）、s9-duoyinzi/balanced #5、s9-duoyinzi/runner #3（观察）、s9-duoyinzi/original #5、s9-duoyinzi/wild #2（观察） | Top3 复核开盘可成交性；复核上游对应版本的开盘执行条件 |
+| 10 | 688592 | 司南导航 | 75 | 机构 75 | top/lh | 复核停牌及开盘涨跌停 |
 
 ## 仅观察
 
 | 排名 | 代码 | 名称 | 综合分 | 分数拆解 | 信号来源 | 开盘复核 |
 |---:|---|---|---:|---|---|---|
-| 1 | 600186 | 莲花控股 | 72 | 趋势 72 | zonghe/S2_3 #3 | 仅观察 |
-| 2 | 000628 | 高新发展 | 68 | 趋势 68 | zonghe/S2_1 #5、zonghe/S2_2 #5、zonghe/S2_4 #5 | 仅观察 |
-| 3 | 300604 | 长川科技 | 61 | S9股票 61 | s9-duoyinzi/runner #14 | 仅观察 |
-| 4 | 300765 | 石药创新 | 61 | S9股票 61 | s9-duoyinzi/champion #6 | 仅观察 |
-| 5 | 301236 | 软通动力 | 61 | S9股票 61 | s9-duoyinzi/champion #7 | 仅观察 |
-| 6 | 600176 | 中国巨石 | 61 | S9股票 61 | s9-duoyinzi/champion #20 | 仅观察 |
-| 7 | 688141 | 杰华特 | 61 | S9股票 61 | s9-duoyinzi/champion #15 | 仅观察 |
-| 8 | 688172 | 燕东微 | 61 | S9股票 61 | s9-duoyinzi/champion #12、s9-duoyinzi/runner #20 | 仅观察 |
-| 9 | 688409 | 富创精密 | 61 | S9股票 61 | s9-duoyinzi/runner #12 | 仅观察 |
+| 1 | 000889 | 中嘉博创 | 72 | 趋势 72 | zonghe/S2_1 #2、zonghe/S2_2 #2、zonghe/S2_3 #2、zonghe/S2_4 #2 | 仅观察 |
+| 2 | 600520 | 三佳科技 | 72 | 趋势 72 | zonghe/S2_1 #3、zonghe/S2_2 #3、zonghe/S2_4 #3 | 仅观察 |
+| 3 | 002642 | 荣联科技 | 68 | 趋势 68 | zonghe/S2_3 #4 | 仅观察 |
+| 4 | 603306 | 华懋科技 | 68 | 趋势 68 | zonghe/S2_3 #5 | 仅观察 |
+| 5 | 688336 | 三生国健 | 67 | S9股票 67 | s9-duoyinzi/champion #4、s9-duoyinzi/runner #17 | 仅观察 |
+| 6 | 002265 | 建设工业 | 61 | S9股票 61 | s9-duoyinzi/champion #10、s9-duoyinzi/runner #20 | 仅观察 |
+| 7 | 300896 | 爱美客 | 61 | S9股票 61 | s9-duoyinzi/champion #17 | 仅观察 |
+| 8 | 600968 | 海油发展 | 61 | S9股票 61 | s9-duoyinzi/champion #19 | 仅观察 |
+| 9 | 688331 | 荣昌生物 | 61 | S9股票 61 | s9-duoyinzi/champion #11 | 仅观察 |
+| 10 | 688835 | 高凯技术 | 61 | S9股票 61 | s9-duoyinzi/champion #15、s9-duoyinzi/runner #19 | 仅观察 |
 
 ## ETF 单列
 
