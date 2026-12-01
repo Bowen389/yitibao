@@ -830,7 +830,7 @@
             "source": "s9-duoyinzi/champion",
             "route": null,
             "detail": {
-              "score": 8.319994715323919
+              "score": 8.319994715323915
             }
           },
           {
@@ -843,7 +843,7 @@
             "source": "s9-duoyinzi/balanced",
             "route": null,
             "detail": {
-              "score": 14.488498296593582
+              "score": 14.488498296593578
             }
           },
           {
@@ -856,7 +856,7 @@
             "source": "s9-duoyinzi/runner",
             "route": null,
             "detail": {
-              "score": 15.9380022870122
+              "score": 15.938002287012196
             }
           },
           {
@@ -869,7 +869,7 @@
             "source": "s9-duoyinzi/original",
             "route": null,
             "detail": {
-              "score": 14.488498296593582
+              "score": 14.488498296593578
             }
           },
           {
@@ -3716,7 +3716,7 @@
             "source": "s9-duoyinzi/champion",
             "route": null,
             "detail": {
-              "score": 9.070075225505764
+              "score": 9.070075225505768
             }
           },
           {
@@ -3729,7 +3729,7 @@
             "source": "s9-duoyinzi/runner",
             "route": null,
             "detail": {
-              "score": 10.951604174852294
+              "score": 10.951604174852298
             }
           }
         ]
