@@ -1,11 +1,13 @@
 {
-  "date": "2026-12-02",
-  "next_session": "2026-12-03",
+  "date": "2026-12-03",
+  "next_session": "2026-12-04",
   "status": "partial",
   "scoring_version": "v1",
   "sources": {
     "zonghe": [],
-    "top": [],
+    "top": [
+      "lh 为暂定结果"
+    ],
     "s9-duoyinzi": [
       "B0 缺失或异常",
       "K3 缺失或异常",
@@ -16,188 +18,96 @@
   "boards": {
     "pending": [
       {
-        "code": "600601",
-        "name": "方正科技",
-        "score": 99,
+        "code": "000158",
+        "name": "常山北明",
+        "score": 96,
         "pending": true,
         "families": {
-          "P2": 61,
-          "机构": 79,
-          "S9股票": 61
+          "趋势": 76,
+          "HGB": 69,
+          "S9股票": 75
         },
         "bonus": 20,
         "evidence": [
           {
-            "code": "600601",
-            "name": "方正科技",
-            "family": "P2",
-            "points": 61,
-            "pending": true,
-            "rank": null,
-            "source": "zonghe/P2",
-            "route": "待缺口",
-            "detail": {}
-          },
-          {
-            "code": "600601",
-            "name": "方正科技",
-            "family": "机构",
-            "points": 79,
-            "pending": true,
-            "rank": null,
-            "source": "top/lh",
-            "route": null,
-            "detail": {
-              "qualifying_amount_yuan": 92939100,
-              "volume_ratio_20": 1.7566171638437502,
-              "volume_tag": "符合量价"
-            }
-          },
-          {
-            "code": "600601",
-            "name": "方正科技",
-            "family": "S9股票",
-            "points": 61,
-            "pending": false,
-            "rank": 8,
-            "source": "s9-duoyinzi/champion",
-            "route": null,
-            "detail": {
-              "score": 9.7918058158947
-            }
-          },
-          {
-            "code": "600601",
-            "name": "方正科技",
-            "family": "S9股票",
-            "points": 61,
-            "pending": true,
-            "rank": 20,
-            "source": "s9-duoyinzi/balanced",
-            "route": null,
-            "detail": {
-              "score": 7.120713242333212
-            }
-          },
-          {
-            "code": "600601",
-            "name": "方正科技",
-            "family": "S9股票",
-            "points": 61,
-            "pending": false,
-            "rank": 16,
-            "source": "s9-duoyinzi/runner",
-            "route": null,
-            "detail": {
-              "score": 11.516274668263879
-            }
-          },
-          {
-            "code": "600601",
-            "name": "方正科技",
-            "family": "S9股票",
-            "points": 61,
-            "pending": true,
-            "rank": 20,
-            "source": "s9-duoyinzi/original",
-            "route": null,
-            "detail": {
-              "score": 7.120713242333212
-            }
-          }
-        ]
-      },
-      {
-        "code": "002261",
-        "name": "拓维信息",
-        "score": 91,
-        "pending": true,
-        "families": {
-          "HGB": 65,
-          "趋势": 68,
-          "S9股票": 71
-        },
-        "bonus": 20,
-        "evidence": [
-          {
-            "code": "002261",
-            "name": "拓维信息",
+            "code": "000158",
+            "name": "常山北明",
             "family": "趋势",
-            "points": 68,
+            "points": 76,
             "pending": false,
-            "rank": 4,
+            "rank": 1,
             "source": "zonghe/S2_1",
             "route": "观察",
             "detail": {
-              "score": 12.557613
+              "score": 16.304945
             }
           },
           {
-            "code": "002261",
-            "name": "拓维信息",
+            "code": "000158",
+            "name": "常山北明",
             "family": "趋势",
-            "points": 68,
-            "pending": false,
-            "rank": 4,
+            "points": 76,
+            "pending": true,
+            "rank": 1,
             "source": "zonghe/S2_2",
             "route": "可复核",
             "detail": {
-              "score": 12.557613
+              "score": 16.304945
             }
           },
           {
-            "code": "002261",
-            "name": "拓维信息",
+            "code": "000158",
+            "name": "常山北明",
             "family": "趋势",
-            "points": 72,
+            "points": 76,
             "pending": false,
-            "rank": 3,
+            "rank": 1,
             "source": "zonghe/S2_3",
             "route": "观察",
             "detail": {
-              "score": 13.753441
+              "score": 17.229749
             }
           },
           {
-            "code": "002261",
-            "name": "拓维信息",
+            "code": "000158",
+            "name": "常山北明",
             "family": "趋势",
-            "points": 68,
+            "points": 76,
             "pending": false,
-            "rank": 4,
+            "rank": 1,
             "source": "zonghe/S2_4",
             "route": "观察",
             "detail": {
-              "score": 12.557613
+              "score": 16.304945
             }
           },
           {
-            "code": "002261",
-            "name": "拓维信息",
+            "code": "000158",
+            "name": "常山北明",
             "family": "HGB",
-            "points": 65,
+            "points": 69,
             "pending": true,
-            "rank": 3,
+            "rank": 1,
             "source": "zonghe/HGB",
             "route": "Top3",
             "detail": {
-              "score": 0.021278
+              "score": 0.026002
             }
           },
           {
-            "code": "002261",
-            "name": "拓维信息",
+            "code": "000158",
+            "name": "常山北明",
             "family": "趋势",
-            "points": 68,
+            "points": 72,
             "pending": true,
-            "rank": 2,
+            "rank": 1,
             "source": "top/v3",
             "route": null,
             "detail": {}
           },
           {
-            "code": "002261",
-            "name": "拓维信息",
+            "code": "000158",
+            "name": "常山北明",
             "family": "S9股票",
             "points": 75,
             "pending": false,
@@ -205,137 +115,7 @@
             "source": "s9-duoyinzi/champion",
             "route": null,
             "detail": {
-              "score": 17.918434843063352
-            }
-          },
-          {
-            "code": "002261",
-            "name": "拓维信息",
-            "family": "S9股票",
-            "points": 71,
-            "pending": true,
-            "rank": 3,
-            "source": "s9-duoyinzi/balanced",
-            "route": null,
-            "detail": {
-              "score": 14.731659792389255
-            }
-          },
-          {
-            "code": "002261",
-            "name": "拓维信息",
-            "family": "S9股票",
-            "points": 71,
-            "pending": false,
-            "rank": 3,
-            "source": "s9-duoyinzi/runner",
-            "route": null,
-            "detail": {
-              "score": 18.71777845641916
-            }
-          },
-          {
-            "code": "002261",
-            "name": "拓维信息",
-            "family": "S9股票",
-            "points": 71,
-            "pending": true,
-            "rank": 3,
-            "source": "s9-duoyinzi/original",
-            "route": null,
-            "detail": {
-              "score": 14.731659792389255
-            }
-          }
-        ]
-      },
-      {
-        "code": "000158",
-        "name": "常山北明",
-        "score": 85,
-        "pending": true,
-        "families": {
-          "HGB": 65,
-          "S9股票": 75
-        },
-        "bonus": 10,
-        "evidence": [
-          {
-            "code": "000158",
-            "name": "常山北明",
-            "family": "趋势",
-            "points": 72,
-            "pending": false,
-            "rank": 3,
-            "source": "zonghe/S2_1",
-            "route": "观察",
-            "detail": {
-              "score": 13.037863
-            }
-          },
-          {
-            "code": "000158",
-            "name": "常山北明",
-            "family": "趋势",
-            "points": 72,
-            "pending": false,
-            "rank": 3,
-            "source": "zonghe/S2_2",
-            "route": "可复核",
-            "detail": {
-              "score": 13.037863
-            }
-          },
-          {
-            "code": "000158",
-            "name": "常山北明",
-            "family": "趋势",
-            "points": 68,
-            "pending": false,
-            "rank": 5,
-            "source": "zonghe/S2_3",
-            "route": "观察",
-            "detail": {
-              "score": 12.825876
-            }
-          },
-          {
-            "code": "000158",
-            "name": "常山北明",
-            "family": "趋势",
-            "points": 72,
-            "pending": false,
-            "rank": 3,
-            "source": "zonghe/S2_4",
-            "route": "观察",
-            "detail": {
-              "score": 13.037863
-            }
-          },
-          {
-            "code": "000158",
-            "name": "常山北明",
-            "family": "HGB",
-            "points": 65,
-            "pending": true,
-            "rank": 2,
-            "source": "zonghe/HGB",
-            "route": "Top3",
-            "detail": {
-              "score": 0.024124
-            }
-          },
-          {
-            "code": "000158",
-            "name": "常山北明",
-            "family": "S9股票",
-            "points": 61,
-            "pending": false,
-            "rank": 14,
-            "source": "s9-duoyinzi/champion",
-            "route": null,
-            "detail": {
-              "score": 8.696758836997475
+              "score": 20.589343065539232
             }
           },
           {
@@ -348,7 +128,7 @@
             "source": "s9-duoyinzi/balanced",
             "route": null,
             "detail": {
-              "score": 15.260511881265472
+              "score": 18.076186121340022
             }
           },
           {
@@ -361,7 +141,7 @@
             "source": "s9-duoyinzi/runner",
             "route": null,
             "detail": {
-              "score": 19.235186822959378
+              "score": 22.576186121340022
             }
           },
           {
@@ -374,7 +154,7 @@
             "source": "s9-duoyinzi/original",
             "route": null,
             "detail": {
-              "score": 15.260511881265472
+              "score": 18.076186121340022
             }
           },
           {
@@ -387,26 +167,26 @@
             "source": "s9-duoyinzi/wild",
             "route": null,
             "detail": {
-              "score": 23.416649961012066
+              "score": 20.910568336083944
             }
           }
         ]
       },
       {
-        "code": "600839",
-        "name": "四川长虹",
-        "score": 84,
+        "code": "002265",
+        "name": "建设工业",
+        "score": 88,
         "pending": true,
         "families": {
           "P2": 61,
-          "趋势": 64,
+          "趋势": 68,
           "S9股票": 61
         },
         "bonus": 20,
         "evidence": [
           {
-            "code": "600839",
-            "name": "四川长虹",
+            "code": "002265",
+            "name": "建设工业",
             "family": "P2",
             "points": 61,
             "pending": true,
@@ -416,104 +196,155 @@
             "detail": {}
           },
           {
-            "code": "600839",
-            "name": "四川长虹",
+            "code": "002265",
+            "name": "建设工业",
             "family": "趋势",
-            "points": 64,
+            "points": 68,
             "pending": true,
-            "rank": 4,
+            "rank": 2,
             "source": "top/v3",
             "route": null,
             "detail": {}
           },
           {
-            "code": "600839",
-            "name": "四川长虹",
+            "code": "002265",
+            "name": "建设工业",
             "family": "S9股票",
             "points": 61,
             "pending": false,
-            "rank": 19,
+            "rank": 7,
             "source": "s9-duoyinzi/champion",
             "route": null,
             "detail": {
-              "score": 8.195455740391555
+              "score": 10.79528024162613
             }
           },
           {
-            "code": "600839",
-            "name": "四川长虹",
+            "code": "002265",
+            "name": "建设工业",
             "family": "S9股票",
             "points": 61,
             "pending": true,
-            "rank": 12,
+            "rank": 9,
             "source": "s9-duoyinzi/balanced",
             "route": null,
             "detail": {
-              "score": 8.979714515158658
+              "score": 8.458398356856453
             }
           },
           {
-            "code": "600839",
-            "name": "四川长虹",
+            "code": "002265",
+            "name": "建设工业",
             "family": "S9股票",
             "points": 61,
             "pending": false,
-            "rank": 12,
+            "rank": 9,
             "source": "s9-duoyinzi/runner",
             "route": null,
             "detail": {
-              "score": 12.665385918195058
+              "score": 12.292449654742398
             }
           },
           {
-            "code": "600839",
-            "name": "四川长虹",
+            "code": "002265",
+            "name": "建设工业",
             "family": "S9股票",
             "points": 61,
             "pending": true,
-            "rank": 12,
+            "rank": 9,
             "source": "s9-duoyinzi/original",
             "route": null,
             "detail": {
-              "score": 8.979714515158658
+              "score": 8.458398356856453
             }
           }
         ]
       },
       {
-        "code": "000716",
-        "name": "黑芝麻",
-        "score": 82,
+        "code": "002407",
+        "name": "多氟多",
+        "score": 87,
         "pending": true,
         "families": {
-          "HGB": 69,
-          "趋势": 72
+          "P2": 61,
+          "趋势": 58,
+          "S9股票": 67
         },
-        "bonus": 10,
+        "bonus": 20,
         "evidence": [
           {
-            "code": "000716",
-            "name": "黑芝麻",
-            "family": "HGB",
-            "points": 69,
+            "code": "002407",
+            "name": "多氟多",
+            "family": "P2",
+            "points": 61,
             "pending": true,
-            "rank": 1,
-            "source": "zonghe/HGB",
-            "route": "Top3",
-            "detail": {
-              "score": 0.025449
-            }
+            "rank": null,
+            "source": "zonghe/P2",
+            "route": "待缺口",
+            "detail": {}
           },
           {
-            "code": "000716",
-            "name": "黑芝麻",
+            "code": "002407",
+            "name": "多氟多",
             "family": "趋势",
-            "points": 72,
+            "points": 58,
             "pending": true,
-            "rank": 1,
+            "rank": 13,
             "source": "top/v3",
             "route": null,
             "detail": {}
+          },
+          {
+            "code": "002407",
+            "name": "多氟多",
+            "family": "S9股票",
+            "points": 67,
+            "pending": false,
+            "rank": 5,
+            "source": "s9-duoyinzi/champion",
+            "route": null,
+            "detail": {
+              "score": 12.87718944204952
+            }
+          },
+          {
+            "code": "002407",
+            "name": "多氟多",
+            "family": "S9股票",
+            "points": 67,
+            "pending": true,
+            "rank": 5,
+            "source": "s9-duoyinzi/balanced",
+            "route": null,
+            "detail": {
+              "score": 11.512227934947514
+            }
+          },
+          {
+            "code": "002407",
+            "name": "多氟多",
+            "family": "S9股票",
+            "points": 67,
+            "pending": false,
+            "rank": 4,
+            "source": "s9-duoyinzi/runner",
+            "route": null,
+            "detail": {
+              "score": 15.639026092049775
+            }
+          },
+          {
+            "code": "002407",
+            "name": "多氟多",
+            "family": "S9股票",
+            "points": 67,
+            "pending": true,
+            "rank": 5,
+            "source": "s9-duoyinzi/original",
+            "route": null,
+            "detail": {
+              "score": 11.512227934947514
+            }
           }
         ]
       },
@@ -523,89 +354,14 @@
         "score": 81,
         "pending": true,
         "families": {
-          "P2": 61,
-          "趋势": 58,
-          "S9股票": 61
-        },
-        "bonus": 20,
-        "evidence": [
-          {
-            "code": "000034",
-            "name": "神州数码",
-            "family": "P2",
-            "points": 61,
-            "pending": true,
-            "rank": null,
-            "source": "zonghe/P2",
-            "route": "待缺口",
-            "detail": {}
-          },
-          {
-            "code": "000034",
-            "name": "神州数码",
-            "family": "趋势",
-            "points": 58,
-            "pending": true,
-            "rank": 10,
-            "source": "top/v3",
-            "route": null,
-            "detail": {}
-          },
-          {
-            "code": "000034",
-            "name": "神州数码",
-            "family": "S9股票",
-            "points": 61,
-            "pending": true,
-            "rank": 9,
-            "source": "s9-duoyinzi/balanced",
-            "route": null,
-            "detail": {
-              "score": 9.384009745944399
-            }
-          },
-          {
-            "code": "000034",
-            "name": "神州数码",
-            "family": "S9股票",
-            "points": 61,
-            "pending": false,
-            "rank": 9,
-            "source": "s9-duoyinzi/runner",
-            "route": null,
-            "detail": {
-              "score": 13.408772238047192
-            }
-          },
-          {
-            "code": "000034",
-            "name": "神州数码",
-            "family": "S9股票",
-            "points": 61,
-            "pending": true,
-            "rank": 9,
-            "source": "s9-duoyinzi/original",
-            "route": null,
-            "detail": {
-              "score": 9.384009745944399
-            }
-          }
-        ]
-      },
-      {
-        "code": "600410",
-        "name": "华胜天成",
-        "score": 81,
-        "pending": true,
-        "families": {
           "趋势": 68,
           "S9股票": 71
         },
         "bonus": 10,
         "evidence": [
           {
-            "code": "600410",
-            "name": "华胜天成",
+            "code": "000034",
+            "name": "神州数码",
             "family": "趋势",
             "points": 68,
             "pending": true,
@@ -615,8 +371,8 @@
             "detail": {}
           },
           {
-            "code": "600410",
-            "name": "华胜天成",
+            "code": "000034",
+            "name": "神州数码",
             "family": "S9股票",
             "points": 71,
             "pending": false,
@@ -624,12 +380,12 @@
             "source": "s9-duoyinzi/champion",
             "route": null,
             "detail": {
-              "score": 14.887440001764993
+              "score": 15.904501437399599
             }
           },
           {
-            "code": "600410",
-            "name": "华胜天成",
+            "code": "000034",
+            "name": "神州数码",
             "family": "S9股票",
             "points": 71,
             "pending": true,
@@ -637,12 +393,12 @@
             "source": "s9-duoyinzi/balanced",
             "route": null,
             "detail": {
-              "score": 14.931097196615802
+              "score": 13.206473418957152
             }
           },
           {
-            "code": "600410",
-            "name": "华胜天成",
+            "code": "000034",
+            "name": "神州数码",
             "family": "S9股票",
             "points": 71,
             "pending": false,
@@ -650,12 +406,12 @@
             "source": "s9-duoyinzi/runner",
             "route": null,
             "detail": {
-              "score": 18.935320463404878
+              "score": 17.22930255570056
             }
           },
           {
-            "code": "600410",
-            "name": "华胜天成",
+            "code": "000034",
+            "name": "神州数码",
             "family": "S9股票",
             "points": 71,
             "pending": true,
@@ -663,12 +419,12 @@
             "source": "s9-duoyinzi/original",
             "route": null,
             "detail": {
-              "score": 14.931097196615802
+              "score": 13.206473418957152
             }
           },
           {
-            "code": "600410",
-            "name": "华胜天成",
+            "code": "000034",
+            "name": "神州数码",
             "family": "S9股票",
             "points": 71,
             "pending": false,
@@ -676,40 +432,230 @@
             "source": "s9-duoyinzi/wild",
             "route": null,
             "detail": {
-              "score": 19.2492640369841
+              "score": 16.239703555050475
             }
           }
         ]
       },
       {
-        "code": "002792",
-        "name": "通宇通讯",
-        "score": 78,
+        "code": "002281",
+        "name": "光迅科技",
+        "score": 81,
         "pending": true,
         "families": {
-          "P2": 61,
-          "BF/G3": 68
+          "趋势": 58,
+          "S9股票": 71
         },
         "bonus": 10,
         "evidence": [
           {
-            "code": "002792",
-            "name": "通宇通讯",
-            "family": "P2",
-            "points": 61,
+            "code": "002281",
+            "name": "光迅科技",
+            "family": "趋势",
+            "points": 58,
             "pending": true,
-            "rank": null,
-            "source": "zonghe/P2",
-            "route": "待缺口",
+            "rank": 18,
+            "source": "top/v3",
+            "route": null,
             "detail": {}
           },
           {
-            "code": "002792",
-            "name": "通宇通讯",
-            "family": "BF/G3",
-            "points": 68,
+            "code": "002281",
+            "name": "光迅科技",
+            "family": "S9股票",
+            "points": 61,
+            "pending": false,
+            "rank": 6,
+            "source": "s9-duoyinzi/champion",
+            "route": null,
+            "detail": {
+              "score": 11.464132615372954
+            }
+          },
+          {
+            "code": "002281",
+            "name": "光迅科技",
+            "family": "S9股票",
+            "points": 71,
+            "pending": true,
+            "rank": 3,
+            "source": "s9-duoyinzi/balanced",
+            "route": null,
+            "detail": {
+              "score": 11.833544235337927
+            }
+          },
+          {
+            "code": "002281",
+            "name": "光迅科技",
+            "family": "S9股票",
+            "points": 61,
+            "pending": false,
+            "rank": 7,
+            "source": "s9-duoyinzi/runner",
+            "route": null,
+            "detail": {
+              "score": 14.535131943114779
+            }
+          },
+          {
+            "code": "002281",
+            "name": "光迅科技",
+            "family": "S9股票",
+            "points": 71,
+            "pending": true,
+            "rank": 3,
+            "source": "s9-duoyinzi/original",
+            "route": null,
+            "detail": {
+              "score": 11.833544235337927
+            }
+          }
+        ]
+      },
+      {
+        "code": "000525",
+        "name": "红太阳",
+        "score": 75,
+        "pending": true,
+        "families": {
+          "HGB": 65,
+          "趋势": 64
+        },
+        "bonus": 10,
+        "evidence": [
+          {
+            "code": "000525",
+            "name": "红太阳",
+            "family": "HGB",
+            "points": 65,
             "pending": true,
             "rank": 2,
+            "source": "zonghe/HGB",
+            "route": "Top3",
+            "detail": {
+              "score": 0.021198
+            }
+          },
+          {
+            "code": "000525",
+            "name": "红太阳",
+            "family": "趋势",
+            "points": 64,
+            "pending": true,
+            "rank": 5,
+            "source": "top/v3",
+            "route": null,
+            "detail": {}
+          }
+        ]
+      },
+      {
+        "code": "000716",
+        "name": "黑芝麻",
+        "score": 75,
+        "pending": true,
+        "families": {
+          "HGB": 65,
+          "趋势": 58
+        },
+        "bonus": 10,
+        "evidence": [
+          {
+            "code": "000716",
+            "name": "黑芝麻",
+            "family": "趋势",
+            "points": 68,
+            "pending": false,
+            "rank": 5,
+            "source": "zonghe/S2_1",
+            "route": "观察",
+            "detail": {
+              "score": 13.166494
+            }
+          },
+          {
+            "code": "000716",
+            "name": "黑芝麻",
+            "family": "趋势",
+            "points": 68,
+            "pending": false,
+            "rank": 5,
+            "source": "zonghe/S2_2",
+            "route": "可复核",
+            "detail": {
+              "score": 13.166494
+            }
+          },
+          {
+            "code": "000716",
+            "name": "黑芝麻",
+            "family": "趋势",
+            "points": 68,
+            "pending": false,
+            "rank": 5,
+            "source": "zonghe/S2_4",
+            "route": "观察",
+            "detail": {
+              "score": 13.166494
+            }
+          },
+          {
+            "code": "000716",
+            "name": "黑芝麻",
+            "family": "HGB",
+            "points": 65,
+            "pending": true,
+            "rank": 3,
+            "source": "zonghe/HGB",
+            "route": "Top3",
+            "detail": {
+              "score": 0.019624
+            }
+          },
+          {
+            "code": "000716",
+            "name": "黑芝麻",
+            "family": "趋势",
+            "points": 58,
+            "pending": true,
+            "rank": 8,
+            "source": "top/v3",
+            "route": null,
+            "detail": {}
+          }
+        ]
+      },
+      {
+        "code": "002246",
+        "name": "北化股份",
+        "score": 72,
+        "pending": true,
+        "families": {
+          "BF/G3": 72
+        },
+        "bonus": 0,
+        "evidence": [
+          {
+            "code": "002246",
+            "name": "北化股份",
+            "family": "BF/G3",
+            "points": 69,
+            "pending": true,
+            "rank": null,
+            "source": "zonghe/H1",
+            "route": "BF A",
+            "detail": {
+              "score": 3.0
+            }
+          },
+          {
+            "code": "002246",
+            "name": "北化股份",
+            "family": "BF/G3",
+            "points": 72,
+            "pending": true,
+            "rank": 1,
             "source": "top/bf",
             "route": null,
             "detail": {
@@ -719,19 +665,19 @@
         ]
       },
       {
-        "code": "603011",
-        "name": "合锻智能",
-        "score": 78,
+        "code": "002152",
+        "name": "广电运通",
+        "score": 71,
         "pending": true,
         "families": {
           "P2": 61,
-          "BF/G3": 68
+          "S9股票": 61
         },
         "bonus": 10,
         "evidence": [
           {
-            "code": "603011",
-            "name": "合锻智能",
+            "code": "002152",
+            "name": "广电运通",
             "family": "P2",
             "points": 61,
             "pending": true,
@@ -741,12 +687,231 @@
             "detail": {}
           },
           {
-            "code": "603011",
-            "name": "合锻智能",
+            "code": "002152",
+            "name": "广电运通",
+            "family": "S9股票",
+            "points": 61,
+            "pending": true,
+            "rank": 7,
+            "source": "s9-duoyinzi/balanced",
+            "route": null,
+            "detail": {
+              "score": 10.898755141445493
+            }
+          },
+          {
+            "code": "002152",
+            "name": "广电运通",
+            "family": "S9股票",
+            "points": 67,
+            "pending": false,
+            "rank": 5,
+            "source": "s9-duoyinzi/runner",
+            "route": null,
+            "detail": {
+              "score": 15.143945253058973
+            }
+          },
+          {
+            "code": "002152",
+            "name": "广电运通",
+            "family": "S9股票",
+            "points": 61,
+            "pending": true,
+            "rank": 7,
+            "source": "s9-duoyinzi/original",
+            "route": null,
+            "detail": {
+              "score": 10.898755141445493
+            }
+          }
+        ]
+      },
+      {
+        "code": "002261",
+        "name": "拓维信息",
+        "score": 71,
+        "pending": true,
+        "families": {
+          "趋势": 58,
+          "S9股票": 61
+        },
+        "bonus": 10,
+        "evidence": [
+          {
+            "code": "002261",
+            "name": "拓维信息",
+            "family": "趋势",
+            "points": 58,
+            "pending": true,
+            "rank": 10,
+            "source": "top/v3",
+            "route": null,
+            "detail": {}
+          },
+          {
+            "code": "002261",
+            "name": "拓维信息",
+            "family": "S9股票",
+            "points": 61,
+            "pending": true,
+            "rank": 11,
+            "source": "s9-duoyinzi/balanced",
+            "route": null,
+            "detail": {
+              "score": 7.963429307455542
+            }
+          },
+          {
+            "code": "002261",
+            "name": "拓维信息",
+            "family": "S9股票",
+            "points": 61,
+            "pending": true,
+            "rank": 11,
+            "source": "s9-duoyinzi/original",
+            "route": null,
+            "detail": {
+              "score": 7.963429307455542
+            }
+          }
+        ]
+      },
+      {
+        "code": "002915",
+        "name": "中欣氟材",
+        "score": 71,
+        "pending": true,
+        "families": {
+          "P2": 61,
+          "趋势": 58
+        },
+        "bonus": 10,
+        "evidence": [
+          {
+            "code": "002915",
+            "name": "中欣氟材",
+            "family": "P2",
+            "points": 61,
+            "pending": true,
+            "rank": null,
+            "source": "zonghe/P2",
+            "route": "待缺口",
+            "detail": {}
+          },
+          {
+            "code": "002915",
+            "name": "中欣氟材",
+            "family": "趋势",
+            "points": 58,
+            "pending": true,
+            "rank": 11,
+            "source": "top/v3",
+            "route": null,
+            "detail": {}
+          }
+        ]
+      },
+      {
+        "code": "003017",
+        "name": "大洋生物",
+        "score": 71,
+        "pending": true,
+        "families": {
+          "P2": 61,
+          "趋势": 58
+        },
+        "bonus": 10,
+        "evidence": [
+          {
+            "code": "003017",
+            "name": "大洋生物",
+            "family": "P2",
+            "points": 61,
+            "pending": true,
+            "rank": null,
+            "source": "zonghe/P2",
+            "route": "待缺口",
+            "detail": {}
+          },
+          {
+            "code": "003017",
+            "name": "大洋生物",
+            "family": "趋势",
+            "points": 58,
+            "pending": true,
+            "rank": 12,
+            "source": "top/v3",
+            "route": null,
+            "detail": {}
+          }
+        ]
+      },
+      {
+        "code": "603823",
+        "name": "百合花",
+        "score": 71,
+        "pending": true,
+        "families": {
+          "P2": 61,
+          "趋势": 58
+        },
+        "bonus": 10,
+        "evidence": [
+          {
+            "code": "603823",
+            "name": "百合花",
+            "family": "P2",
+            "points": 61,
+            "pending": true,
+            "rank": null,
+            "source": "zonghe/P2",
+            "route": "待缺口",
+            "detail": {}
+          },
+          {
+            "code": "603823",
+            "name": "百合花",
+            "family": "趋势",
+            "points": 58,
+            "pending": true,
+            "rank": 14,
+            "source": "top/v3",
+            "route": null,
+            "detail": {}
+          }
+        ]
+      },
+      {
+        "code": "002226",
+        "name": "江南化工",
+        "score": 69,
+        "pending": true,
+        "families": {
+          "BF/G3": 69
+        },
+        "bonus": 0,
+        "evidence": [
+          {
+            "code": "002226",
+            "name": "江南化工",
+            "family": "BF/G3",
+            "points": 69,
+            "pending": true,
+            "rank": null,
+            "source": "zonghe/H1",
+            "route": "BF A",
+            "detail": {
+              "score": 3.0
+            }
+          },
+          {
+            "code": "002226",
+            "name": "江南化工",
             "family": "BF/G3",
             "points": 68,
             "pending": true,
-            "rank": 3,
+            "rank": 2,
             "source": "top/bf",
             "route": null,
             "detail": {
@@ -758,36 +923,24 @@
       {
         "code": "000062",
         "name": "深圳华强",
-        "score": 77,
+        "score": 67,
         "pending": true,
         "families": {
-          "P2": 61,
           "S9股票": 67
         },
-        "bonus": 10,
+        "bonus": 0,
         "evidence": [
-          {
-            "code": "000062",
-            "name": "深圳华强",
-            "family": "P2",
-            "points": 61,
-            "pending": true,
-            "rank": null,
-            "source": "zonghe/P2",
-            "route": "待缺口",
-            "detail": {}
-          },
           {
             "code": "000062",
             "name": "深圳华强",
             "family": "S9股票",
             "points": 61,
             "pending": false,
-            "rank": 6,
+            "rank": 16,
             "source": "s9-duoyinzi/champion",
             "route": null,
             "detail": {
-              "score": 10.840891074830022
+              "score": 8.252911209631204
             }
           },
           {
@@ -800,20 +953,20 @@
             "source": "s9-duoyinzi/balanced",
             "route": null,
             "detail": {
-              "score": 14.177799634716465
+              "score": 11.635326301316557
             }
           },
           {
             "code": "000062",
             "name": "深圳华强",
             "family": "S9股票",
-            "points": 67,
+            "points": 61,
             "pending": false,
-            "rank": 4,
+            "rank": 6,
             "source": "s9-duoyinzi/runner",
             "route": null,
             "detail": {
-              "score": 17.911894823591297
+              "score": 15.084061380728087
             }
           },
           {
@@ -826,25 +979,47 @@
             "source": "s9-duoyinzi/original",
             "route": null,
             "detail": {
-              "score": 14.177799634716465
+              "score": 11.635326301316557
             }
           }
         ]
       },
       {
-        "code": "002065",
-        "name": "东华软件",
-        "score": 77,
+        "code": "002439",
+        "name": "启明星辰",
+        "score": 64,
         "pending": true,
         "families": {
-          "P2": 61,
-          "S9股票": 67
+          "趋势": 64
         },
-        "bonus": 10,
+        "bonus": 0,
         "evidence": [
           {
-            "code": "002065",
-            "name": "东华软件",
+            "code": "002439",
+            "name": "启明星辰",
+            "family": "趋势",
+            "points": 64,
+            "pending": true,
+            "rank": 4,
+            "source": "top/v3",
+            "route": null,
+            "detail": {}
+          }
+        ]
+      },
+      {
+        "code": "000545",
+        "name": "金浦钛业",
+        "score": 61,
+        "pending": true,
+        "families": {
+          "P2": 61
+        },
+        "bonus": 0,
+        "evidence": [
+          {
+            "code": "000545",
+            "name": "金浦钛业",
             "family": "P2",
             "points": 61,
             "pending": true,
@@ -852,7 +1027,203 @@
             "source": "zonghe/P2",
             "route": "待缺口",
             "detail": {}
-          },
+          }
+        ]
+      },
+      {
+        "code": "000555",
+        "name": "神州信息",
+        "score": 61,
+        "pending": true,
+        "families": {
+          "P2": 61
+        },
+        "bonus": 0,
+        "evidence": [
+          {
+            "code": "000555",
+            "name": "神州信息",
+            "family": "P2",
+            "points": 61,
+            "pending": true,
+            "rank": null,
+            "source": "zonghe/P2",
+            "route": "待缺口",
+            "detail": {}
+          }
+        ]
+      },
+      {
+        "code": "000564",
+        "name": "供销大集",
+        "score": 61,
+        "pending": true,
+        "families": {
+          "P2": 61
+        },
+        "bonus": 0,
+        "evidence": [
+          {
+            "code": "000564",
+            "name": "供销大集",
+            "family": "P2",
+            "points": 61,
+            "pending": true,
+            "rank": null,
+            "source": "zonghe/P2",
+            "route": "待缺口",
+            "detail": {}
+          }
+        ]
+      },
+      {
+        "code": "000691",
+        "name": "亚太实业",
+        "score": 61,
+        "pending": true,
+        "families": {
+          "P2": 61
+        },
+        "bonus": 0,
+        "evidence": [
+          {
+            "code": "000691",
+            "name": "亚太实业",
+            "family": "P2",
+            "points": 61,
+            "pending": true,
+            "rank": null,
+            "source": "zonghe/P2",
+            "route": "待缺口",
+            "detail": {}
+          }
+        ]
+      },
+      {
+        "code": "000788",
+        "name": "北大医药",
+        "score": 61,
+        "pending": true,
+        "families": {
+          "P2": 61
+        },
+        "bonus": 0,
+        "evidence": [
+          {
+            "code": "000788",
+            "name": "北大医药",
+            "family": "P2",
+            "points": 61,
+            "pending": true,
+            "rank": null,
+            "source": "zonghe/P2",
+            "route": "待缺口",
+            "detail": {}
+          }
+        ]
+      },
+      {
+        "code": "001223",
+        "name": "欧克科技",
+        "score": 61,
+        "pending": true,
+        "families": {
+          "P2": 61
+        },
+        "bonus": 0,
+        "evidence": [
+          {
+            "code": "001223",
+            "name": "欧克科技",
+            "family": "P2",
+            "points": 61,
+            "pending": true,
+            "rank": null,
+            "source": "zonghe/P2",
+            "route": "待缺口",
+            "detail": {}
+          }
+        ]
+      },
+      {
+        "code": "002017",
+        "name": "东信和平",
+        "score": 61,
+        "pending": true,
+        "families": {
+          "P2": 61
+        },
+        "bonus": 0,
+        "evidence": [
+          {
+            "code": "002017",
+            "name": "东信和平",
+            "family": "P2",
+            "points": 61,
+            "pending": true,
+            "rank": null,
+            "source": "zonghe/P2",
+            "route": "待缺口",
+            "detail": {}
+          }
+        ]
+      },
+      {
+        "code": "002054",
+        "name": "德美化工",
+        "score": 61,
+        "pending": true,
+        "families": {
+          "P2": 61
+        },
+        "bonus": 0,
+        "evidence": [
+          {
+            "code": "002054",
+            "name": "德美化工",
+            "family": "P2",
+            "points": 61,
+            "pending": true,
+            "rank": null,
+            "source": "zonghe/P2",
+            "route": "待缺口",
+            "detail": {}
+          }
+        ]
+      },
+      {
+        "code": "002058",
+        "name": "紫竹高科",
+        "score": 61,
+        "pending": true,
+        "families": {
+          "P2": 61
+        },
+        "bonus": 0,
+        "evidence": [
+          {
+            "code": "002058",
+            "name": "紫竹高科",
+            "family": "P2",
+            "points": 61,
+            "pending": true,
+            "rank": null,
+            "source": "zonghe/P2",
+            "route": "待缺口",
+            "detail": {}
+          }
+        ]
+      },
+      {
+        "code": "002065",
+        "name": "东华软件",
+        "score": 61,
+        "pending": true,
+        "families": {
+          "S9股票": 61
+        },
+        "bonus": 0,
+        "evidence": [
           {
             "code": "002065",
             "name": "东华软件",
@@ -863,128 +1234,132 @@
             "source": "s9-duoyinzi/champion",
             "route": null,
             "detail": {
-              "score": 14.835458842850425
+              "score": 14.33845742669905
             }
           },
           {
             "code": "002065",
             "name": "东华软件",
             "family": "S9股票",
-            "points": 67,
+            "points": 61,
             "pending": true,
-            "rank": 5,
+            "rank": 6,
             "source": "s9-duoyinzi/balanced",
             "route": null,
             "detail": {
-              "score": 12.102599995495716
+              "score": 11.465414130647297
             }
           },
           {
             "code": "002065",
             "name": "东华软件",
             "family": "S9股票",
-            "points": 67,
+            "points": 71,
             "pending": false,
-            "rank": 5,
+            "rank": 3,
             "source": "s9-duoyinzi/runner",
             "route": null,
             "detail": {
-              "score": 15.937435377531454
+              "score": 15.777820927610444
             }
           },
           {
             "code": "002065",
             "name": "东华软件",
             "family": "S9股票",
-            "points": 67,
+            "points": 61,
             "pending": true,
-            "rank": 5,
+            "rank": 6,
             "source": "s9-duoyinzi/original",
             "route": null,
             "detail": {
-              "score": 12.102599995495716
+              "score": 11.465414130647297
             }
           }
         ]
       },
       {
-        "code": "002026",
-        "name": "山东威达",
-        "score": 76,
+        "code": "002069",
+        "name": "獐子岛",
+        "score": 61,
         "pending": true,
         "families": {
-          "趋势": 76
+          "P2": 61
         },
         "bonus": 0,
         "evidence": [
           {
-            "code": "002026",
-            "name": "山东威达",
-            "family": "趋势",
-            "points": 76,
-            "pending": false,
-            "rank": 1,
-            "source": "zonghe/S2_1",
-            "route": "观察",
-            "detail": {
-              "score": 16.04515
-            }
-          },
-          {
-            "code": "002026",
-            "name": "山东威达",
-            "family": "趋势",
-            "points": 76,
+            "code": "002069",
+            "name": "獐子岛",
+            "family": "P2",
+            "points": 61,
             "pending": true,
-            "rank": 1,
-            "source": "zonghe/S2_2",
-            "route": "可复核",
-            "detail": {
-              "score": 16.04515
-            }
-          },
-          {
-            "code": "002026",
-            "name": "山东威达",
-            "family": "趋势",
-            "points": 76,
-            "pending": false,
-            "rank": 1,
-            "source": "zonghe/S2_3",
-            "route": "观察",
-            "detail": {
-              "score": 16.317654
-            }
-          },
-          {
-            "code": "002026",
-            "name": "山东威达",
-            "family": "趋势",
-            "points": 76,
-            "pending": false,
-            "rank": 1,
-            "source": "zonghe/S2_4",
-            "route": "观察",
-            "detail": {
-              "score": 16.04515
-            }
+            "rank": null,
+            "source": "zonghe/P2",
+            "route": "待缺口",
+            "detail": {}
           }
         ]
       },
       {
-        "code": "603887",
-        "name": "城地香江",
-        "score": 74,
+        "code": "002093",
+        "name": "国脉科技",
+        "score": 61,
         "pending": true,
         "families": {
-          "P2": 61,
-          "BF/G3": 64
+          "P2": 61
         },
-        "bonus": 10,
+        "bonus": 0,
         "evidence": [
           {
-            "code": "603887",
-            "name": "城地香江",
+            "code": "002093",
+            "name": "国脉科技",
+            "family": "P2",
+            "points": 61,
+            "pending": true,
+            "rank": null,
+            "source": "zonghe/P2",
+            "route": "待缺口",
+            "detail": {}
+          }
+        ]
+      },
+      {
+        "code": "002104",
+        "name": "恒宝股份",
+        "score": 61,
+        "pending": true,
+        "families": {
+          "P2": 61
+        },
+        "bonus": 0,
+        "evidence": [
+          {
+            "code": "002104",
+            "name": "恒宝股份",
+            "family": "P2",
+            "points": 61,
+            "pending": true,
+            "rank": null,
+            "source": "zonghe/P2",
+            "route": "待缺口",
+            "detail": {}
+          }
+        ]
+      },
+      {
+        "code": "002131",
+        "name": "利欧股份",
+        "score": 61,
+        "pending": true,
+        "families": {
+          "P2": 61
+        },
+        "bonus": 0,
+        "evidence": [
+          {
+            "code": "002131",
+            "name": "利欧股份",
             "family": "P2",
             "points": 61,
             "pending": true,
@@ -994,59 +1369,46 @@
             "detail": {}
           },
           {
-            "code": "603887",
-            "name": "城地香江",
-            "family": "BF/G3",
-            "points": 64,
-            "pending": true,
-            "rank": 4,
-            "source": "top/bf",
+            "code": "002131",
+            "name": "利欧股份",
+            "family": "S9股票",
+            "points": 61,
+            "pending": false,
+            "rank": 11,
+            "source": "s9-duoyinzi/champion",
             "route": null,
             "detail": {
-              "score": 3
+              "score": 9.122943762692387
+            }
+          },
+          {
+            "code": "002131",
+            "name": "利欧股份",
+            "family": "S9股票",
+            "points": 61,
+            "pending": false,
+            "rank": 18,
+            "source": "s9-duoyinzi/runner",
+            "route": null,
+            "detail": {
+              "score": 9.745014329982444
             }
           }
         ]
       },
       {
-        "code": "002724",
-        "name": "海洋王",
-        "score": 72,
+        "code": "002268",
+        "name": "电科网安",
+        "score": 61,
         "pending": true,
         "families": {
-          "BF/G3": 72
+          "P2": 61
         },
         "bonus": 0,
         "evidence": [
           {
-            "code": "002724",
-            "name": "海洋王",
-            "family": "BF/G3",
-            "points": 72,
-            "pending": true,
-            "rank": 1,
-            "source": "top/bf",
-            "route": null,
-            "detail": {
-              "score": 3
-            }
-          }
-        ]
-      },
-      {
-        "code": "000536",
-        "name": "华映科技",
-        "score": 71,
-        "pending": true,
-        "families": {
-          "P2": 61,
-          "趋势": 58
-        },
-        "bonus": 10,
-        "evidence": [
-          {
-            "code": "000536",
-            "name": "华映科技",
+            "code": "002268",
+            "name": "电科网安",
             "family": "P2",
             "points": 61,
             "pending": true,
@@ -1054,16 +1416,28 @@
             "source": "zonghe/P2",
             "route": "待缺口",
             "detail": {}
-          },
+          }
+        ]
+      },
+      {
+        "code": "002274",
+        "name": "华昌化工",
+        "score": 61,
+        "pending": true,
+        "families": {
+          "P2": 61
+        },
+        "bonus": 0,
+        "evidence": [
           {
-            "code": "000536",
-            "name": "华映科技",
-            "family": "趋势",
-            "points": 58,
+            "code": "002274",
+            "name": "华昌化工",
+            "family": "P2",
+            "points": 61,
             "pending": true,
-            "rank": 8,
-            "source": "top/v3",
-            "route": null,
+            "rank": null,
+            "source": "zonghe/P2",
+            "route": "待缺口",
             "detail": {}
           }
         ]
@@ -1071,17 +1445,54 @@
       {
         "code": "002436",
         "name": "兴森科技",
-        "score": 71,
+        "score": 61,
         "pending": true,
         "families": {
-          "P2": 61,
           "S9股票": 61
         },
-        "bonus": 10,
+        "bonus": 0,
         "evidence": [
           {
             "code": "002436",
             "name": "兴森科技",
+            "family": "S9股票",
+            "points": 61,
+            "pending": true,
+            "rank": 12,
+            "source": "s9-duoyinzi/balanced",
+            "route": null,
+            "detail": {
+              "score": 7.832194351840437
+            }
+          },
+          {
+            "code": "002436",
+            "name": "兴森科技",
+            "family": "S9股票",
+            "points": 61,
+            "pending": true,
+            "rank": 12,
+            "source": "s9-duoyinzi/original",
+            "route": null,
+            "detail": {
+              "score": 7.832194351840437
+            }
+          }
+        ]
+      },
+      {
+        "code": "002549",
+        "name": "凯美特气",
+        "score": 61,
+        "pending": true,
+        "families": {
+          "P2": 61
+        },
+        "bonus": 0,
+        "evidence": [
+          {
+            "code": "002549",
+            "name": "凯美特气",
             "family": "P2",
             "points": 61,
             "pending": true,
@@ -1089,134 +1500,61 @@
             "source": "zonghe/P2",
             "route": "待缺口",
             "detail": {}
-          },
+          }
+        ]
+      },
+      {
+        "code": "002683",
+        "name": "广东宏大",
+        "score": 61,
+        "pending": true,
+        "families": {
+          "S9股票": 61
+        },
+        "bonus": 0,
+        "evidence": [
           {
-            "code": "002436",
-            "name": "兴森科技",
+            "code": "002683",
+            "name": "广东宏大",
             "family": "S9股票",
-            "points": 67,
+            "points": 61,
             "pending": false,
-            "rank": 5,
+            "rank": 13,
             "source": "s9-duoyinzi/champion",
             "route": null,
             "detail": {
-              "score": 11.417687472490941
+              "score": 8.886707864919448
             }
           },
           {
-            "code": "002436",
-            "name": "兴森科技",
+            "code": "002683",
+            "name": "广东宏大",
             "family": "S9股票",
             "points": 61,
             "pending": true,
-            "rank": 7,
+            "rank": 14,
             "source": "s9-duoyinzi/balanced",
             "route": null,
             "detail": {
-              "score": 10.816641632029247
+              "score": 7.400021555362831
             }
           },
           {
-            "code": "002436",
-            "name": "兴森科技",
+            "code": "002683",
+            "name": "广东宏大",
             "family": "S9股票",
             "points": 61,
             "pending": false,
-            "rank": 7,
+            "rank": 10,
             "source": "s9-duoyinzi/runner",
             "route": null,
             "detail": {
-              "score": 14.746683393887299
+              "score": 11.377279725367126
             }
           },
           {
-            "code": "002436",
-            "name": "兴森科技",
-            "family": "S9股票",
-            "points": 61,
-            "pending": true,
-            "rank": 7,
-            "source": "s9-duoyinzi/original",
-            "route": null,
-            "detail": {
-              "score": 10.816641632029247
-            }
-          }
-        ]
-      },
-      {
-        "code": "002439",
-        "name": "启明星辰",
-        "score": 71,
-        "pending": true,
-        "families": {
-          "P2": 61,
-          "趋势": 58
-        },
-        "bonus": 10,
-        "evidence": [
-          {
-            "code": "002439",
-            "name": "启明星辰",
-            "family": "P2",
-            "points": 61,
-            "pending": true,
-            "rank": null,
-            "source": "zonghe/P2",
-            "route": "待缺口",
-            "detail": {}
-          },
-          {
-            "code": "002439",
-            "name": "启明星辰",
-            "family": "趋势",
-            "points": 58,
-            "pending": true,
-            "rank": 9,
-            "source": "top/v3",
-            "route": null,
-            "detail": {}
-          }
-        ]
-      },
-      {
-        "code": "603186",
-        "name": "华正新材",
-        "score": 71,
-        "pending": true,
-        "families": {
-          "趋势": 58,
-          "S9股票": 61
-        },
-        "bonus": 10,
-        "evidence": [
-          {
-            "code": "603186",
-            "name": "华正新材",
-            "family": "趋势",
-            "points": 58,
-            "pending": true,
-            "rank": 23,
-            "source": "top/v3",
-            "route": null,
-            "detail": {}
-          },
-          {
-            "code": "603186",
-            "name": "华正新材",
-            "family": "S9股票",
-            "points": 61,
-            "pending": true,
-            "rank": 14,
-            "source": "s9-duoyinzi/balanced",
-            "route": null,
-            "detail": {
-              "score": 8.818004345673023
-            }
-          },
-          {
-            "code": "603186",
-            "name": "华正新材",
+            "code": "002683",
+            "name": "广东宏大",
             "family": "S9股票",
             "points": 61,
             "pending": true,
@@ -1224,305 +1562,612 @@
             "source": "s9-duoyinzi/original",
             "route": null,
             "detail": {
-              "score": 8.818004345673023
+              "score": 7.400021555362831
             }
           }
         ]
       },
       {
-        "code": "002579",
-        "name": "中京电子",
-        "score": 64,
+        "code": "002783",
+        "name": "凯龙股份",
+        "score": 61,
         "pending": true,
         "families": {
-          "趋势": 64
+          "P2": 61
         },
         "bonus": 0,
         "evidence": [
           {
-            "code": "002579",
-            "name": "中京电子",
+            "code": "002783",
+            "name": "凯龙股份",
+            "family": "P2",
+            "points": 61,
+            "pending": true,
+            "rank": null,
+            "source": "zonghe/P2",
+            "route": "待缺口",
+            "detail": {}
+          },
+          {
+            "code": "002783",
+            "name": "凯龙股份",
             "family": "趋势",
-            "points": 64,
-            "pending": true,
-            "rank": 5,
-            "source": "top/v3",
-            "route": null,
-            "detail": {}
-          }
-        ]
-      },
-      {
-        "code": "000409",
-        "name": "云鼎科技",
-        "score": 61,
-        "pending": true,
-        "families": {
-          "P2": 61
-        },
-        "bonus": 0,
-        "evidence": [
-          {
-            "code": "000409",
-            "name": "云鼎科技",
-            "family": "P2",
-            "points": 61,
-            "pending": true,
-            "rank": null,
-            "source": "zonghe/P2",
-            "route": "待缺口",
-            "detail": {}
-          }
-        ]
-      },
-      {
-        "code": "000831",
-        "name": "中国稀土",
-        "score": 61,
-        "pending": true,
-        "families": {
-          "S9股票": 61
-        },
-        "bonus": 0,
-        "evidence": [
-          {
-            "code": "000831",
-            "name": "中国稀土",
-            "family": "S9股票",
-            "points": 61,
-            "pending": true,
-            "rank": 18,
-            "source": "s9-duoyinzi/balanced",
-            "route": null,
-            "detail": {
-              "score": 7.552730500886295
-            }
-          },
-          {
-            "code": "000831",
-            "name": "中国稀土",
-            "family": "S9股票",
-            "points": 61,
-            "pending": true,
-            "rank": 18,
-            "source": "s9-duoyinzi/original",
-            "route": null,
-            "detail": {
-              "score": 7.552730500886295
-            }
-          }
-        ]
-      },
-      {
-        "code": "000860",
-        "name": "顺鑫农业",
-        "score": 61,
-        "pending": true,
-        "families": {
-          "P2": 61
-        },
-        "bonus": 0,
-        "evidence": [
-          {
-            "code": "000860",
-            "name": "顺鑫农业",
-            "family": "P2",
-            "points": 61,
-            "pending": true,
-            "rank": null,
-            "source": "zonghe/P2",
-            "route": "待缺口",
-            "detail": {}
-          }
-        ]
-      },
-      {
-        "code": "000925",
-        "name": "众合科技",
-        "score": 61,
-        "pending": true,
-        "families": {
-          "P2": 61
-        },
-        "bonus": 0,
-        "evidence": [
-          {
-            "code": "000925",
-            "name": "众合科技",
-            "family": "P2",
-            "points": 61,
-            "pending": true,
-            "rank": null,
-            "source": "zonghe/P2",
-            "route": "待缺口",
-            "detail": {}
-          }
-        ]
-      },
-      {
-        "code": "000951",
-        "name": "中国重汽",
-        "score": 61,
-        "pending": true,
-        "families": {
-          "S9股票": 61
-        },
-        "bonus": 0,
-        "evidence": [
-          {
-            "code": "000951",
-            "name": "中国重汽",
-            "family": "S9股票",
-            "points": 61,
-            "pending": true,
-            "rank": 16,
-            "source": "s9-duoyinzi/balanced",
-            "route": null,
-            "detail": {
-              "score": 8.150240443400591
-            }
-          },
-          {
-            "code": "000951",
-            "name": "中国重汽",
-            "family": "S9股票",
-            "points": 61,
-            "pending": true,
-            "rank": 16,
-            "source": "s9-duoyinzi/original",
-            "route": null,
-            "detail": {
-              "score": 8.150240443400591
-            }
-          }
-        ]
-      },
-      {
-        "code": "000988",
-        "name": "华工科技",
-        "score": 61,
-        "pending": true,
-        "families": {
-          "P2": 61
-        },
-        "bonus": 0,
-        "evidence": [
-          {
-            "code": "000988",
-            "name": "华工科技",
-            "family": "P2",
-            "points": 61,
-            "pending": true,
-            "rank": null,
-            "source": "zonghe/P2",
-            "route": "待缺口",
-            "detail": {}
-          },
-          {
-            "code": "000988",
-            "name": "华工科技",
-            "family": "S9股票",
-            "points": 61,
+            "points": 72,
             "pending": false,
+            "rank": 2,
+            "source": "zonghe/S2_1",
+            "route": "观察",
+            "detail": {
+              "score": 14.267385
+            }
+          },
+          {
+            "code": "002783",
+            "name": "凯龙股份",
+            "family": "趋势",
+            "points": 72,
+            "pending": false,
+            "rank": 2,
+            "source": "zonghe/S2_2",
+            "route": "可复核",
+            "detail": {
+              "score": 14.267385
+            }
+          },
+          {
+            "code": "002783",
+            "name": "凯龙股份",
+            "family": "趋势",
+            "points": 72,
+            "pending": false,
+            "rank": 2,
+            "source": "zonghe/S2_3",
+            "route": "观察",
+            "detail": {
+              "score": 14.122177
+            }
+          },
+          {
+            "code": "002783",
+            "name": "凯龙股份",
+            "family": "趋势",
+            "points": 72,
+            "pending": false,
+            "rank": 2,
+            "source": "zonghe/S2_4",
+            "route": "观察",
+            "detail": {
+              "score": 14.267385
+            }
+          }
+        ]
+      },
+      {
+        "code": "002909",
+        "name": "集泰股份",
+        "score": 61,
+        "pending": true,
+        "families": {
+          "P2": 61
+        },
+        "bonus": 0,
+        "evidence": [
+          {
+            "code": "002909",
+            "name": "集泰股份",
+            "family": "P2",
+            "points": 61,
+            "pending": true,
+            "rank": null,
+            "source": "zonghe/P2",
+            "route": "待缺口",
+            "detail": {}
+          }
+        ]
+      },
+      {
+        "code": "002971",
+        "name": "和远气体",
+        "score": 61,
+        "pending": true,
+        "families": {
+          "P2": 61
+        },
+        "bonus": 0,
+        "evidence": [
+          {
+            "code": "002971",
+            "name": "和远气体",
+            "family": "P2",
+            "points": 61,
+            "pending": true,
+            "rank": null,
+            "source": "zonghe/P2",
+            "route": "待缺口",
+            "detail": {}
+          }
+        ]
+      },
+      {
+        "code": "003002",
+        "name": "壶化股份",
+        "score": 61,
+        "pending": true,
+        "families": {
+          "P2": 61
+        },
+        "bonus": 0,
+        "evidence": [
+          {
+            "code": "003002",
+            "name": "壶化股份",
+            "family": "P2",
+            "points": 61,
+            "pending": true,
+            "rank": null,
+            "source": "zonghe/P2",
+            "route": "待缺口",
+            "detail": {}
+          }
+        ]
+      },
+      {
+        "code": "003042",
+        "name": "中农联合",
+        "score": 61,
+        "pending": true,
+        "families": {
+          "P2": 61
+        },
+        "bonus": 0,
+        "evidence": [
+          {
+            "code": "003042",
+            "name": "中农联合",
+            "family": "P2",
+            "points": 61,
+            "pending": true,
+            "rank": null,
+            "source": "zonghe/P2",
+            "route": "待缺口",
+            "detail": {}
+          }
+        ]
+      },
+      {
+        "code": "300054",
+        "name": "鼎龙股份",
+        "score": 61,
+        "pending": true,
+        "families": {
+          "S9股票": 61
+        },
+        "bonus": 0,
+        "evidence": [
+          {
+            "code": "300054",
+            "name": "鼎龙股份",
+            "family": "S9股票",
+            "points": 61,
+            "pending": true,
             "rank": 17,
+            "source": "s9-duoyinzi/balanced",
+            "route": null,
+            "detail": {
+              "score": 6.5575762789379395
+            }
+          },
+          {
+            "code": "300054",
+            "name": "鼎龙股份",
+            "family": "S9股票",
+            "points": 61,
+            "pending": true,
+            "rank": 17,
+            "source": "s9-duoyinzi/original",
+            "route": null,
+            "detail": {
+              "score": 6.5575762789379395
+            }
+          }
+        ]
+      },
+      {
+        "code": "300346",
+        "name": "南大光电",
+        "score": 61,
+        "pending": true,
+        "families": {
+          "S9股票": 61
+        },
+        "bonus": 0,
+        "evidence": [
+          {
+            "code": "300346",
+            "name": "南大光电",
+            "family": "S9股票",
+            "points": 61,
+            "pending": false,
+            "rank": 15,
             "source": "s9-duoyinzi/champion",
             "route": null,
             "detail": {
-              "score": 8.490877981831474
+              "score": 8.370250727915792
             }
           },
           {
-            "code": "000988",
-            "name": "华工科技",
+            "code": "300346",
+            "name": "南大光电",
+            "family": "S9股票",
+            "points": 61,
+            "pending": true,
+            "rank": 18,
+            "source": "s9-duoyinzi/balanced",
+            "route": null,
+            "detail": {
+              "score": 6.53492908629394
+            }
+          },
+          {
+            "code": "300346",
+            "name": "南大光电",
             "family": "S9股票",
             "points": 61,
             "pending": false,
+            "rank": 19,
+            "source": "s9-duoyinzi/runner",
+            "route": null,
+            "detail": {
+              "score": 9.739559058222836
+            }
+          },
+          {
+            "code": "300346",
+            "name": "南大光电",
+            "family": "S9股票",
+            "points": 61,
+            "pending": true,
+            "rank": 18,
+            "source": "s9-duoyinzi/original",
+            "route": null,
+            "detail": {
+              "score": 6.53492908629394
+            }
+          }
+        ]
+      },
+      {
+        "code": "600141",
+        "name": "兴发集团",
+        "score": 61,
+        "pending": true,
+        "families": {
+          "S9股票": 61
+        },
+        "bonus": 0,
+        "evidence": [
+          {
+            "code": "600141",
+            "name": "兴发集团",
+            "family": "S9股票",
+            "points": 61,
+            "pending": true,
+            "rank": 13,
+            "source": "s9-duoyinzi/balanced",
+            "route": null,
+            "detail": {
+              "score": 7.519672356378017
+            }
+          },
+          {
+            "code": "600141",
+            "name": "兴发集团",
+            "family": "S9股票",
+            "points": 61,
+            "pending": true,
+            "rank": 13,
+            "source": "s9-duoyinzi/original",
+            "route": null,
+            "detail": {
+              "score": 7.519672356378017
+            }
+          }
+        ]
+      },
+      {
+        "code": "600160",
+        "name": "巨化股份",
+        "score": 61,
+        "pending": true,
+        "families": {
+          "S9股票": 61
+        },
+        "bonus": 0,
+        "evidence": [
+          {
+            "code": "600160",
+            "name": "巨化股份",
+            "family": "S9股票",
+            "points": 61,
+            "pending": true,
+            "rank": 19,
+            "source": "s9-duoyinzi/balanced",
+            "route": null,
+            "detail": {
+              "score": 6.423691654444839
+            }
+          },
+          {
+            "code": "600160",
+            "name": "巨化股份",
+            "family": "S9股票",
+            "points": 61,
+            "pending": true,
+            "rank": 19,
+            "source": "s9-duoyinzi/original",
+            "route": null,
+            "detail": {
+              "score": 6.423691654444839
+            }
+          }
+        ]
+      },
+      {
+        "code": "600328",
+        "name": "中盐化工",
+        "score": 61,
+        "pending": true,
+        "families": {
+          "P2": 61
+        },
+        "bonus": 0,
+        "evidence": [
+          {
+            "code": "600328",
+            "name": "中盐化工",
+            "family": "P2",
+            "points": 61,
+            "pending": true,
+            "rank": null,
+            "source": "zonghe/P2",
+            "route": "待缺口",
+            "detail": {}
+          }
+        ]
+      },
+      {
+        "code": "600470",
+        "name": "六国化工",
+        "score": 61,
+        "pending": true,
+        "families": {
+          "P2": 61
+        },
+        "bonus": 0,
+        "evidence": [
+          {
+            "code": "600470",
+            "name": "六国化工",
+            "family": "P2",
+            "points": 61,
+            "pending": true,
+            "rank": null,
+            "source": "zonghe/P2",
+            "route": "待缺口",
+            "detail": {}
+          }
+        ]
+      },
+      {
+        "code": "600579",
+        "name": "中化装备",
+        "score": 61,
+        "pending": true,
+        "families": {
+          "P2": 61
+        },
+        "bonus": 0,
+        "evidence": [
+          {
+            "code": "600579",
+            "name": "中化装备",
+            "family": "P2",
+            "points": 61,
+            "pending": true,
+            "rank": null,
+            "source": "zonghe/P2",
+            "route": "待缺口",
+            "detail": {}
+          }
+        ]
+      },
+      {
+        "code": "601678",
+        "name": "滨化股份",
+        "score": 61,
+        "pending": true,
+        "families": {
+          "P2": 61
+        },
+        "bonus": 0,
+        "evidence": [
+          {
+            "code": "601678",
+            "name": "滨化股份",
+            "family": "P2",
+            "points": 61,
+            "pending": true,
+            "rank": null,
+            "source": "zonghe/P2",
+            "route": "待缺口",
+            "detail": {}
+          }
+        ]
+      },
+      {
+        "code": "603029",
+        "name": "天鹅股份",
+        "score": 61,
+        "pending": true,
+        "families": {
+          "P2": 61
+        },
+        "bonus": 0,
+        "evidence": [
+          {
+            "code": "603029",
+            "name": "天鹅股份",
+            "family": "P2",
+            "points": 61,
+            "pending": true,
+            "rank": null,
+            "source": "zonghe/P2",
+            "route": "待缺口",
+            "detail": {}
+          }
+        ]
+      },
+      {
+        "code": "603738",
+        "name": "泰晶科技",
+        "score": 61,
+        "pending": true,
+        "families": {
+          "P2": 61
+        },
+        "bonus": 0,
+        "evidence": [
+          {
+            "code": "603738",
+            "name": "泰晶科技",
+            "family": "P2",
+            "points": 61,
+            "pending": true,
+            "rank": null,
+            "source": "zonghe/P2",
+            "route": "待缺口",
+            "detail": {}
+          }
+        ]
+      },
+      {
+        "code": "603977",
+        "name": "国泰集团",
+        "score": 61,
+        "pending": true,
+        "families": {
+          "P2": 61
+        },
+        "bonus": 0,
+        "evidence": [
+          {
+            "code": "603977",
+            "name": "国泰集团",
+            "family": "P2",
+            "points": 61,
+            "pending": true,
+            "rank": null,
+            "source": "zonghe/P2",
+            "route": "待缺口",
+            "detail": {}
+          },
+          {
+            "code": "603977",
+            "name": "国泰集团",
+            "family": "趋势",
+            "points": 68,
+            "pending": false,
+            "rank": 5,
+            "source": "zonghe/S2_3",
+            "route": "观察",
+            "detail": {
+              "score": 12.16908
+            }
+          }
+        ]
+      },
+      {
+        "code": "688027",
+        "name": "国盾量子",
+        "score": 61,
+        "pending": true,
+        "families": {
+          "S9股票": 61
+        },
+        "bonus": 0,
+        "evidence": [
+          {
+            "code": "688027",
+            "name": "国盾量子",
+            "family": "机构",
+            "points": 78,
+            "pending": false,
+            "rank": null,
+            "source": "top/lh",
+            "route": null,
+            "detail": {
+              "qualifying_amount_yuan": 162205923.11,
+              "volume_ratio_20": 3.2503638504791352,
+              "volume_tag": "未通过：量比≥3"
+            }
+          },
+          {
+            "code": "688027",
+            "name": "国盾量子",
+            "family": "S9股票",
+            "points": 61,
+            "pending": false,
+            "rank": 9,
+            "source": "s9-duoyinzi/champion",
+            "route": null,
+            "detail": {
+              "score": 9.556477914692167
+            }
+          },
+          {
+            "code": "688027",
+            "name": "国盾量子",
+            "family": "S9股票",
+            "points": 61,
+            "pending": true,
             "rank": 20,
-            "source": "s9-duoyinzi/runner",
-            "route": null,
-            "detail": {
-              "score": 9.804681769381697
-            }
-          }
-        ]
-      },
-      {
-        "code": "001268",
-        "name": "联合精密",
-        "score": 61,
-        "pending": true,
-        "families": {
-          "P2": 61
-        },
-        "bonus": 0,
-        "evidence": [
-          {
-            "code": "001268",
-            "name": "联合精密",
-            "family": "P2",
-            "points": 61,
-            "pending": true,
-            "rank": null,
-            "source": "zonghe/P2",
-            "route": "待缺口",
-            "detail": {}
-          }
-        ]
-      },
-      {
-        "code": "002025",
-        "name": "航天电器",
-        "score": 61,
-        "pending": true,
-        "families": {
-          "S9股票": 61
-        },
-        "bonus": 0,
-        "evidence": [
-          {
-            "code": "002025",
-            "name": "航天电器",
-            "family": "S9股票",
-            "points": 61,
-            "pending": true,
-            "rank": 15,
             "source": "s9-duoyinzi/balanced",
             "route": null,
             "detail": {
-              "score": 8.811660506533135
+              "score": 6.413647146015167
             }
           },
           {
-            "code": "002025",
-            "name": "航天电器",
+            "code": "688027",
+            "name": "国盾量子",
             "family": "S9股票",
             "points": 61,
             "pending": false,
-            "rank": 15,
+            "rank": 13,
             "source": "s9-duoyinzi/runner",
             "route": null,
             "detail": {
-              "score": 11.604140344939776
+              "score": 11.12690532067507
             }
           },
           {
-            "code": "002025",
-            "name": "航天电器",
+            "code": "688027",
+            "name": "国盾量子",
             "family": "S9股票",
             "points": 61,
             "pending": true,
-            "rank": 15,
+            "rank": 20,
             "source": "s9-duoyinzi/original",
             "route": null,
             "detail": {
-              "score": 8.811660506533135
+              "score": 6.413647146015167
             }
           }
         ]
       },
       {
-        "code": "002179",
-        "name": "中航光电",
+        "code": "688146",
+        "name": "中船特气",
         "score": 61,
         "pending": true,
         "families": {
@@ -1531,230 +2176,8 @@
         "bonus": 0,
         "evidence": [
           {
-            "code": "002179",
-            "name": "中航光电",
-            "family": "S9股票",
-            "points": 61,
-            "pending": true,
-            "rank": 19,
-            "source": "s9-duoyinzi/balanced",
-            "route": null,
-            "detail": {
-              "score": 7.473545121201395
-            }
-          },
-          {
-            "code": "002179",
-            "name": "中航光电",
-            "family": "S9股票",
-            "points": 61,
-            "pending": true,
-            "rank": 19,
-            "source": "s9-duoyinzi/original",
-            "route": null,
-            "detail": {
-              "score": 7.473545121201395
-            }
-          }
-        ]
-      },
-      {
-        "code": "002183",
-        "name": "怡亚通",
-        "score": 61,
-        "pending": true,
-        "families": {
-          "P2": 61
-        },
-        "bonus": 0,
-        "evidence": [
-          {
-            "code": "002183",
-            "name": "怡亚通",
-            "family": "P2",
-            "points": 61,
-            "pending": true,
-            "rank": null,
-            "source": "zonghe/P2",
-            "route": "待缺口",
-            "detail": {}
-          }
-        ]
-      },
-      {
-        "code": "002331",
-        "name": "皖通科技",
-        "score": 61,
-        "pending": true,
-        "families": {
-          "P2": 61
-        },
-        "bonus": 0,
-        "evidence": [
-          {
-            "code": "002331",
-            "name": "皖通科技",
-            "family": "P2",
-            "points": 61,
-            "pending": true,
-            "rank": null,
-            "source": "zonghe/P2",
-            "route": "待缺口",
-            "detail": {}
-          }
-        ]
-      },
-      {
-        "code": "002388",
-        "name": "新亚制程",
-        "score": 61,
-        "pending": true,
-        "families": {
-          "P2": 61
-        },
-        "bonus": 0,
-        "evidence": [
-          {
-            "code": "002388",
-            "name": "新亚制程",
-            "family": "P2",
-            "points": 61,
-            "pending": true,
-            "rank": null,
-            "source": "zonghe/P2",
-            "route": "待缺口",
-            "detail": {}
-          }
-        ]
-      },
-      {
-        "code": "002443",
-        "name": "金洲管道",
-        "score": 61,
-        "pending": true,
-        "families": {
-          "P2": 61
-        },
-        "bonus": 0,
-        "evidence": [
-          {
-            "code": "002443",
-            "name": "金洲管道",
-            "family": "P2",
-            "points": 61,
-            "pending": true,
-            "rank": null,
-            "source": "zonghe/P2",
-            "route": "待缺口",
-            "detail": {}
-          }
-        ]
-      },
-      {
-        "code": "002565",
-        "name": "顺灏股份",
-        "score": 61,
-        "pending": true,
-        "families": {
-          "P2": 61
-        },
-        "bonus": 0,
-        "evidence": [
-          {
-            "code": "002565",
-            "name": "顺灏股份",
-            "family": "P2",
-            "points": 61,
-            "pending": true,
-            "rank": null,
-            "source": "zonghe/P2",
-            "route": "待缺口",
-            "detail": {}
-          }
-        ]
-      },
-      {
-        "code": "002767",
-        "name": "先锋电子",
-        "score": 61,
-        "pending": true,
-        "families": {
-          "P2": 61
-        },
-        "bonus": 0,
-        "evidence": [
-          {
-            "code": "002767",
-            "name": "先锋电子",
-            "family": "P2",
-            "points": 61,
-            "pending": true,
-            "rank": null,
-            "source": "zonghe/P2",
-            "route": "待缺口",
-            "detail": {}
-          }
-        ]
-      },
-      {
-        "code": "002930",
-        "name": "宏川智慧",
-        "score": 61,
-        "pending": true,
-        "families": {
-          "P2": 61
-        },
-        "bonus": 0,
-        "evidence": [
-          {
-            "code": "002930",
-            "name": "宏川智慧",
-            "family": "P2",
-            "points": 61,
-            "pending": true,
-            "rank": null,
-            "source": "zonghe/P2",
-            "route": "待缺口",
-            "detail": {}
-          }
-        ]
-      },
-      {
-        "code": "002947",
-        "name": "恒铭达",
-        "score": 61,
-        "pending": true,
-        "families": {
-          "P2": 61
-        },
-        "bonus": 0,
-        "evidence": [
-          {
-            "code": "002947",
-            "name": "恒铭达",
-            "family": "P2",
-            "points": 61,
-            "pending": true,
-            "rank": null,
-            "source": "zonghe/P2",
-            "route": "待缺口",
-            "detail": {}
-          }
-        ]
-      },
-      {
-        "code": "300339",
-        "name": "润和软件",
-        "score": 61,
-        "pending": true,
-        "families": {
-          "S9股票": 61
-        },
-        "bonus": 0,
-        "evidence": [
-          {
-            "code": "300339",
-            "name": "润和软件",
+            "code": "688146",
+            "name": "中船特气",
             "family": "S9股票",
             "points": 67,
             "pending": false,
@@ -1762,628 +2185,53 @@
             "source": "s9-duoyinzi/champion",
             "route": null,
             "detail": {
-              "score": 12.178819408443783
+              "score": 13.304320351652127
             }
           },
           {
-            "code": "300339",
-            "name": "润和软件",
+            "code": "688146",
+            "name": "中船特气",
             "family": "S9股票",
             "points": 61,
             "pending": true,
-            "rank": 13,
+            "rank": 15,
             "source": "s9-duoyinzi/balanced",
             "route": null,
             "detail": {
-              "score": 8.885033298383926
+              "score": 7.390711785398043
             }
           },
           {
-            "code": "300339",
-            "name": "润和软件",
-            "family": "S9股票",
-            "points": 61,
-            "pending": false,
-            "rank": 11,
-            "source": "s9-duoyinzi/runner",
-            "route": null,
-            "detail": {
-              "score": 12.80844323952472
-            }
-          },
-          {
-            "code": "300339",
-            "name": "润和软件",
-            "family": "S9股票",
-            "points": 61,
-            "pending": true,
-            "rank": 13,
-            "source": "s9-duoyinzi/original",
-            "route": null,
-            "detail": {
-              "score": 8.885033298383926
-            }
-          }
-        ]
-      },
-      {
-        "code": "301236",
-        "name": "软通动力",
-        "score": 61,
-        "pending": true,
-        "families": {
-          "S9股票": 61
-        },
-        "bonus": 0,
-        "evidence": [
-          {
-            "code": "301236",
-            "name": "软通动力",
-            "family": "S9股票",
-            "points": 61,
-            "pending": false,
-            "rank": 18,
-            "source": "s9-duoyinzi/champion",
-            "route": null,
-            "detail": {
-              "score": 8.393862019600588
-            }
-          },
-          {
-            "code": "301236",
-            "name": "软通动力",
-            "family": "S9股票",
-            "points": 61,
-            "pending": true,
-            "rank": 10,
-            "source": "s9-duoyinzi/balanced",
-            "route": null,
-            "detail": {
-              "score": 9.369845355933608
-            }
-          },
-          {
-            "code": "301236",
-            "name": "软通动力",
-            "family": "S9股票",
-            "points": 61,
-            "pending": false,
-            "rank": 13,
-            "source": "s9-duoyinzi/runner",
-            "route": null,
-            "detail": {
-              "score": 12.283167130538232
-            }
-          },
-          {
-            "code": "301236",
-            "name": "软通动力",
-            "family": "S9股票",
-            "points": 61,
-            "pending": true,
-            "rank": 10,
-            "source": "s9-duoyinzi/original",
-            "route": null,
-            "detail": {
-              "score": 9.369845355933608
-            }
-          }
-        ]
-      },
-      {
-        "code": "301316",
-        "name": "慧博云通",
-        "score": 61,
-        "pending": true,
-        "families": {
-          "S9股票": 61
-        },
-        "bonus": 0,
-        "evidence": [
-          {
-            "code": "301316",
-            "name": "慧博云通",
+            "code": "688146",
+            "name": "中船特气",
             "family": "S9股票",
             "points": 61,
             "pending": false,
             "rank": 15,
-            "source": "s9-duoyinzi/champion",
+            "source": "s9-duoyinzi/runner",
             "route": null,
             "detail": {
-              "score": 8.49953030837792
+              "score": 10.741389913725481
             }
           },
           {
-            "code": "301316",
-            "name": "慧博云通",
+            "code": "688146",
+            "name": "中船特气",
             "family": "S9股票",
             "points": 61,
             "pending": true,
-            "rank": 11,
-            "source": "s9-duoyinzi/balanced",
-            "route": null,
-            "detail": {
-              "score": 9.281042651123656
-            }
-          },
-          {
-            "code": "301316",
-            "name": "慧博云通",
-            "family": "S9股票",
-            "points": 61,
-            "pending": true,
-            "rank": 11,
+            "rank": 15,
             "source": "s9-duoyinzi/original",
             "route": null,
             "detail": {
-              "score": 9.281042651123656
+              "score": 7.390711785398043
             }
           }
         ]
       },
       {
-        "code": "600605",
-        "name": "汇通能源",
-        "score": 61,
-        "pending": true,
-        "families": {
-          "P2": 61
-        },
-        "bonus": 0,
-        "evidence": [
-          {
-            "code": "600605",
-            "name": "汇通能源",
-            "family": "P2",
-            "points": 61,
-            "pending": true,
-            "rank": null,
-            "source": "zonghe/P2",
-            "route": "待缺口",
-            "detail": {}
-          }
-        ]
-      },
-      {
-        "code": "600611",
-        "name": "大众交通",
-        "score": 61,
-        "pending": true,
-        "families": {
-          "P2": 61
-        },
-        "bonus": 0,
-        "evidence": [
-          {
-            "code": "600611",
-            "name": "大众交通",
-            "family": "P2",
-            "points": 61,
-            "pending": true,
-            "rank": null,
-            "source": "zonghe/P2",
-            "route": "待缺口",
-            "detail": {}
-          }
-        ]
-      },
-      {
-        "code": "600892",
-        "name": "大晟文化",
-        "score": 61,
-        "pending": true,
-        "families": {
-          "P2": 61
-        },
-        "bonus": 0,
-        "evidence": [
-          {
-            "code": "600892",
-            "name": "大晟文化",
-            "family": "P2",
-            "points": 61,
-            "pending": true,
-            "rank": null,
-            "source": "zonghe/P2",
-            "route": "待缺口",
-            "detail": {}
-          }
-        ]
-      },
-      {
-        "code": "601869",
-        "name": "长飞光纤",
-        "score": 61,
-        "pending": true,
-        "families": {
-          "P2": 61
-        },
-        "bonus": 0,
-        "evidence": [
-          {
-            "code": "601869",
-            "name": "长飞光纤",
-            "family": "P2",
-            "points": 61,
-            "pending": true,
-            "rank": null,
-            "source": "zonghe/P2",
-            "route": "待缺口",
-            "detail": {}
-          }
-        ]
-      },
-      {
-        "code": "603051",
-        "name": "鹿山新材",
-        "score": 61,
-        "pending": true,
-        "families": {
-          "P2": 61
-        },
-        "bonus": 0,
-        "evidence": [
-          {
-            "code": "603051",
-            "name": "鹿山新材",
-            "family": "P2",
-            "points": 61,
-            "pending": true,
-            "rank": null,
-            "source": "zonghe/P2",
-            "route": "待缺口",
-            "detail": {}
-          }
-        ]
-      },
-      {
-        "code": "603080",
-        "name": "新疆火炬",
-        "score": 61,
-        "pending": true,
-        "families": {
-          "P2": 61
-        },
-        "bonus": 0,
-        "evidence": [
-          {
-            "code": "603080",
-            "name": "新疆火炬",
-            "family": "P2",
-            "points": 61,
-            "pending": true,
-            "rank": null,
-            "source": "zonghe/P2",
-            "route": "待缺口",
-            "detail": {}
-          }
-        ]
-      },
-      {
-        "code": "603097",
-        "name": "江苏华辰",
-        "score": 61,
-        "pending": true,
-        "families": {
-          "P2": 61
-        },
-        "bonus": 0,
-        "evidence": [
-          {
-            "code": "603097",
-            "name": "江苏华辰",
-            "family": "P2",
-            "points": 61,
-            "pending": true,
-            "rank": null,
-            "source": "zonghe/P2",
-            "route": "待缺口",
-            "detail": {}
-          }
-        ]
-      },
-      {
-        "code": "603109",
-        "name": "神驰机电",
-        "score": 61,
-        "pending": true,
-        "families": {
-          "P2": 61
-        },
-        "bonus": 0,
-        "evidence": [
-          {
-            "code": "603109",
-            "name": "神驰机电",
-            "family": "P2",
-            "points": 61,
-            "pending": true,
-            "rank": null,
-            "source": "zonghe/P2",
-            "route": "待缺口",
-            "detail": {}
-          }
-        ]
-      },
-      {
-        "code": "603206",
-        "name": "嘉环科技",
-        "score": 61,
-        "pending": true,
-        "families": {
-          "P2": 61
-        },
-        "bonus": 0,
-        "evidence": [
-          {
-            "code": "603206",
-            "name": "嘉环科技",
-            "family": "P2",
-            "points": 61,
-            "pending": true,
-            "rank": null,
-            "source": "zonghe/P2",
-            "route": "待缺口",
-            "detail": {}
-          }
-        ]
-      },
-      {
-        "code": "603232",
-        "name": "格尔软件",
-        "score": 61,
-        "pending": true,
-        "families": {
-          "P2": 61
-        },
-        "bonus": 0,
-        "evidence": [
-          {
-            "code": "603232",
-            "name": "格尔软件",
-            "family": "P2",
-            "points": 61,
-            "pending": true,
-            "rank": null,
-            "source": "zonghe/P2",
-            "route": "待缺口",
-            "detail": {}
-          }
-        ]
-      },
-      {
-        "code": "603270",
-        "name": "金帝股份",
-        "score": 61,
-        "pending": true,
-        "families": {
-          "P2": 61
-        },
-        "bonus": 0,
-        "evidence": [
-          {
-            "code": "603270",
-            "name": "金帝股份",
-            "family": "P2",
-            "points": 61,
-            "pending": true,
-            "rank": null,
-            "source": "zonghe/P2",
-            "route": "待缺口",
-            "detail": {}
-          }
-        ]
-      },
-      {
-        "code": "603366",
-        "name": "日出东方",
-        "score": 61,
-        "pending": true,
-        "families": {
-          "P2": 61
-        },
-        "bonus": 0,
-        "evidence": [
-          {
-            "code": "603366",
-            "name": "日出东方",
-            "family": "P2",
-            "points": 61,
-            "pending": true,
-            "rank": null,
-            "source": "zonghe/P2",
-            "route": "待缺口",
-            "detail": {}
-          }
-        ]
-      },
-      {
-        "code": "603496",
-        "name": "恒为科技",
-        "score": 61,
-        "pending": true,
-        "families": {
-          "P2": 61
-        },
-        "bonus": 0,
-        "evidence": [
-          {
-            "code": "603496",
-            "name": "恒为科技",
-            "family": "P2",
-            "points": 61,
-            "pending": true,
-            "rank": null,
-            "source": "zonghe/P2",
-            "route": "待缺口",
-            "detail": {}
-          }
-        ]
-      },
-      {
-        "code": "603583",
-        "name": "捷昌驱动",
-        "score": 61,
-        "pending": true,
-        "families": {
-          "P2": 61
-        },
-        "bonus": 0,
-        "evidence": [
-          {
-            "code": "603583",
-            "name": "捷昌驱动",
-            "family": "P2",
-            "points": 61,
-            "pending": true,
-            "rank": null,
-            "source": "zonghe/P2",
-            "route": "待缺口",
-            "detail": {}
-          }
-        ]
-      },
-      {
-        "code": "603595",
-        "name": "东尼电子",
-        "score": 61,
-        "pending": true,
-        "families": {
-          "P2": 61
-        },
-        "bonus": 0,
-        "evidence": [
-          {
-            "code": "603595",
-            "name": "东尼电子",
-            "family": "P2",
-            "points": 61,
-            "pending": true,
-            "rank": null,
-            "source": "zonghe/P2",
-            "route": "待缺口",
-            "detail": {}
-          }
-        ]
-      },
-      {
-        "code": "603706",
-        "name": "东方环宇",
-        "score": 61,
-        "pending": true,
-        "families": {
-          "P2": 61
-        },
-        "bonus": 0,
-        "evidence": [
-          {
-            "code": "603706",
-            "name": "东方环宇",
-            "family": "P2",
-            "points": 61,
-            "pending": true,
-            "rank": null,
-            "source": "zonghe/P2",
-            "route": "待缺口",
-            "detail": {}
-          }
-        ]
-      },
-      {
-        "code": "603708",
-        "name": "家家悦",
-        "score": 61,
-        "pending": true,
-        "families": {
-          "P2": 61
-        },
-        "bonus": 0,
-        "evidence": [
-          {
-            "code": "603708",
-            "name": "家家悦",
-            "family": "P2",
-            "points": 61,
-            "pending": true,
-            "rank": null,
-            "source": "zonghe/P2",
-            "route": "待缺口",
-            "detail": {}
-          }
-        ]
-      },
-      {
-        "code": "603880",
-        "name": "南卫股份",
-        "score": 61,
-        "pending": true,
-        "families": {
-          "P2": 61
-        },
-        "bonus": 0,
-        "evidence": [
-          {
-            "code": "603880",
-            "name": "南卫股份",
-            "family": "P2",
-            "points": 61,
-            "pending": true,
-            "rank": null,
-            "source": "zonghe/P2",
-            "route": "待缺口",
-            "detail": {}
-          }
-        ]
-      },
-      {
-        "code": "603881",
-        "name": "数据港",
-        "score": 61,
-        "pending": true,
-        "families": {
-          "P2": 61
-        },
-        "bonus": 0,
-        "evidence": [
-          {
-            "code": "603881",
-            "name": "数据港",
-            "family": "P2",
-            "points": 61,
-            "pending": true,
-            "rank": null,
-            "source": "zonghe/P2",
-            "route": "待缺口",
-            "detail": {}
-          }
-        ]
-      },
-      {
-        "code": "605128",
-        "name": "上海沿浦",
-        "score": 61,
-        "pending": true,
-        "families": {
-          "P2": 61
-        },
-        "bonus": 0,
-        "evidence": [
-          {
-            "code": "605128",
-            "name": "上海沿浦",
-            "family": "P2",
-            "points": 61,
-            "pending": true,
-            "rank": null,
-            "source": "zonghe/P2",
-            "route": "待缺口",
-            "detail": {}
-          }
-        ]
-      },
-      {
-        "code": "688801",
-        "name": "燧原科技",
+        "code": "688220",
+        "name": "翱捷科技",
         "score": 61,
         "pending": true,
         "families": {
@@ -2392,8 +2240,72 @@
         "bonus": 0,
         "evidence": [
           {
-            "code": "688801",
-            "name": "燧原科技",
+            "code": "688220",
+            "name": "翱捷科技",
+            "family": "S9股票",
+            "points": 61,
+            "pending": false,
+            "rank": 20,
+            "source": "s9-duoyinzi/champion",
+            "route": null,
+            "detail": {
+              "score": 7.99648559972659
+            }
+          },
+          {
+            "code": "688220",
+            "name": "翱捷科技",
+            "family": "S9股票",
+            "points": 61,
+            "pending": true,
+            "rank": 8,
+            "source": "s9-duoyinzi/balanced",
+            "route": null,
+            "detail": {
+              "score": 9.68606498160835
+            }
+          },
+          {
+            "code": "688220",
+            "name": "翱捷科技",
+            "family": "S9股票",
+            "points": 61,
+            "pending": false,
+            "rank": 8,
+            "source": "s9-duoyinzi/runner",
+            "route": null,
+            "detail": {
+              "score": 13.452374071694628
+            }
+          },
+          {
+            "code": "688220",
+            "name": "翱捷科技",
+            "family": "S9股票",
+            "points": 61,
+            "pending": true,
+            "rank": 8,
+            "source": "s9-duoyinzi/original",
+            "route": null,
+            "detail": {
+              "score": 9.68606498160835
+            }
+          }
+        ]
+      },
+      {
+        "code": "688295",
+        "name": "中复神鹰",
+        "score": 61,
+        "pending": true,
+        "families": {
+          "S9股票": 61
+        },
+        "bonus": 0,
+        "evidence": [
+          {
+            "code": "688295",
+            "name": "中复神鹰",
             "family": "S9股票",
             "points": 61,
             "pending": false,
@@ -2401,181 +2313,104 @@
             "source": "s9-duoyinzi/champion",
             "route": null,
             "detail": {
-              "score": 9.025039296869375
+              "score": 9.104046362237787
             }
           },
           {
-            "code": "688801",
-            "name": "燧原科技",
+            "code": "688295",
+            "name": "中复神鹰",
             "family": "S9股票",
             "points": 61,
             "pending": true,
-            "rank": 17,
+            "rank": 16,
             "source": "s9-duoyinzi/balanced",
             "route": null,
             "detail": {
-              "score": 7.906890087280825
+              "score": 7.135432198762375
             }
           },
           {
-            "code": "688801",
-            "name": "燧原科技",
+            "code": "688295",
+            "name": "中复神鹰",
             "family": "S9股票",
             "points": 61,
             "pending": false,
+            "rank": 12,
+            "source": "s9-duoyinzi/runner",
+            "route": null,
+            "detail": {
+              "score": 11.194701539692709
+            }
+          },
+          {
+            "code": "688295",
+            "name": "中复神鹰",
+            "family": "S9股票",
+            "points": 61,
+            "pending": true,
+            "rank": 16,
+            "source": "s9-duoyinzi/original",
+            "route": null,
+            "detail": {
+              "score": 7.135432198762375
+            }
+          }
+        ]
+      },
+      {
+        "code": "688548",
+        "name": "广钢气体",
+        "score": 61,
+        "pending": true,
+        "families": {
+          "S9股票": 61
+        },
+        "bonus": 0,
+        "evidence": [
+          {
+            "code": "688548",
+            "name": "广钢气体",
+            "family": "S9股票",
+            "points": 61,
+            "pending": true,
             "rank": 10,
-            "source": "s9-duoyinzi/runner",
-            "route": null,
-            "detail": {
-              "score": 13.100849393187811
-            }
-          },
-          {
-            "code": "688801",
-            "name": "燧原科技",
-            "family": "S9股票",
-            "points": 61,
-            "pending": true,
-            "rank": 17,
-            "source": "s9-duoyinzi/original",
-            "route": null,
-            "detail": {
-              "score": 7.906890087280825
-            }
-          }
-        ]
-      },
-      {
-        "code": "688809",
-        "name": "强一股份",
-        "score": 61,
-        "pending": true,
-        "families": {
-          "S9股票": 61
-        },
-        "bonus": 0,
-        "evidence": [
-          {
-            "code": "688809",
-            "name": "强一股份",
-            "family": "S9股票",
-            "points": 61,
-            "pending": false,
-            "rank": 13,
-            "source": "s9-duoyinzi/champion",
-            "route": null,
-            "detail": {
-              "score": 8.785180959500593
-            }
-          },
-          {
-            "code": "688809",
-            "name": "强一股份",
-            "family": "S9股票",
-            "points": 61,
-            "pending": true,
-            "rank": 8,
             "source": "s9-duoyinzi/balanced",
             "route": null,
             "detail": {
-              "score": 10.611785495185412
+              "score": 8.223180320486113
             }
           },
           {
-            "code": "688809",
-            "name": "强一股份",
+            "code": "688548",
+            "name": "广钢气体",
             "family": "S9股票",
             "points": 61,
             "pending": false,
-            "rank": 6,
+            "rank": 20,
             "source": "s9-duoyinzi/runner",
             "route": null,
             "detail": {
-              "score": 15.537585428286
+              "score": 9.466845315632499
             }
           },
           {
-            "code": "688809",
-            "name": "强一股份",
+            "code": "688548",
+            "name": "广钢气体",
             "family": "S9股票",
             "points": 61,
             "pending": true,
-            "rank": 8,
+            "rank": 10,
             "source": "s9-duoyinzi/original",
             "route": null,
             "detail": {
-              "score": 10.611785495185412
+              "score": 8.223180320486113
             }
           }
         ]
       },
       {
-        "code": "688835",
-        "name": "高凯技术",
-        "score": 61,
-        "pending": true,
-        "families": {
-          "S9股票": 61
-        },
-        "bonus": 0,
-        "evidence": [
-          {
-            "code": "688835",
-            "name": "高凯技术",
-            "family": "S9股票",
-            "points": 61,
-            "pending": false,
-            "rank": 7,
-            "source": "s9-duoyinzi/champion",
-            "route": null,
-            "detail": {
-              "score": 10.82458038122082
-            }
-          },
-          {
-            "code": "688835",
-            "name": "高凯技术",
-            "family": "S9股票",
-            "points": 61,
-            "pending": true,
-            "rank": 6,
-            "source": "s9-duoyinzi/balanced",
-            "route": null,
-            "detail": {
-              "score": 11.445497051873458
-            }
-          },
-          {
-            "code": "688835",
-            "name": "高凯技术",
-            "family": "S9股票",
-            "points": 61,
-            "pending": false,
-            "rank": 8,
-            "source": "s9-duoyinzi/runner",
-            "route": null,
-            "detail": {
-              "score": 13.479348408860067
-            }
-          },
-          {
-            "code": "688835",
-            "name": "高凯技术",
-            "family": "S9股票",
-            "points": 61,
-            "pending": true,
-            "rank": 6,
-            "source": "s9-duoyinzi/original",
-            "route": null,
-            "detail": {
-              "score": 11.445497051873458
-            }
-          }
-        ]
-      },
-      {
-        "code": "000525",
-        "name": "红太阳",
+        "code": "000420",
+        "name": "吉林化纤",
         "score": 58,
         "pending": true,
         "families": {
@@ -2584,81 +2419,12 @@
         "bonus": 0,
         "evidence": [
           {
-            "code": "000525",
-            "name": "红太阳",
+            "code": "000420",
+            "name": "吉林化纤",
             "family": "趋势",
             "points": 58,
             "pending": true,
-            "rank": 12,
-            "source": "top/v3",
-            "route": null,
-            "detail": {}
-          }
-        ]
-      },
-      {
-        "code": "000547",
-        "name": "航天发展",
-        "score": 58,
-        "pending": true,
-        "families": {
-          "趋势": 58
-        },
-        "bonus": 0,
-        "evidence": [
-          {
-            "code": "000547",
-            "name": "航天发展",
-            "family": "趋势",
-            "points": 58,
-            "pending": true,
-            "rank": 22,
-            "source": "top/v3",
-            "route": null,
-            "detail": {}
-          }
-        ]
-      },
-      {
-        "code": "000858",
-        "name": "五 粮 液",
-        "score": 58,
-        "pending": true,
-        "families": {
-          "趋势": 58
-        },
-        "bonus": 0,
-        "evidence": [
-          {
-            "code": "000858",
-            "name": "五 粮 液",
-            "family": "趋势",
-            "points": 58,
-            "pending": true,
-            "rank": 25,
-            "source": "top/v3",
-            "route": null,
-            "detail": {}
-          }
-        ]
-      },
-      {
-        "code": "000895",
-        "name": "双汇发展",
-        "score": 58,
-        "pending": true,
-        "families": {
-          "趋势": 58
-        },
-        "bonus": 0,
-        "evidence": [
-          {
-            "code": "000895",
-            "name": "双汇发展",
-            "family": "趋势",
-            "points": 58,
-            "pending": true,
-            "rank": 27,
+            "rank": 19,
             "source": "top/v3",
             "route": null,
             "detail": {}
@@ -2681,7 +2447,7 @@
             "family": "趋势",
             "points": 58,
             "pending": true,
-            "rank": 13,
+            "rank": 20,
             "source": "top/v3",
             "route": null,
             "detail": {}
@@ -2689,8 +2455,8 @@
         ]
       },
       {
-        "code": "002585",
-        "name": "双星新材",
+        "code": "002497",
+        "name": "雅化集团",
         "score": 58,
         "pending": true,
         "families": {
@@ -2699,77 +2465,8 @@
         "bonus": 0,
         "evidence": [
           {
-            "code": "002585",
-            "name": "双星新材",
-            "family": "趋势",
-            "points": 58,
-            "pending": true,
-            "rank": 18,
-            "source": "top/v3",
-            "route": null,
-            "detail": {}
-          }
-        ]
-      },
-      {
-        "code": "002897",
-        "name": "意华股份",
-        "score": 58,
-        "pending": true,
-        "families": {
-          "趋势": 58
-        },
-        "bonus": 0,
-        "evidence": [
-          {
-            "code": "002897",
-            "name": "意华股份",
-            "family": "趋势",
-            "points": 58,
-            "pending": true,
-            "rank": 15,
-            "source": "top/v3",
-            "route": null,
-            "detail": {}
-          }
-        ]
-      },
-      {
-        "code": "600392",
-        "name": "盛和资源",
-        "score": 58,
-        "pending": true,
-        "families": {
-          "趋势": 58
-        },
-        "bonus": 0,
-        "evidence": [
-          {
-            "code": "600392",
-            "name": "盛和资源",
-            "family": "趋势",
-            "points": 58,
-            "pending": true,
-            "rank": 19,
-            "source": "top/v3",
-            "route": null,
-            "detail": {}
-          }
-        ]
-      },
-      {
-        "code": "600641",
-        "name": "先导基电",
-        "score": 58,
-        "pending": true,
-        "families": {
-          "趋势": 58
-        },
-        "bonus": 0,
-        "evidence": [
-          {
-            "code": "600641",
-            "name": "先导基电",
+            "code": "002497",
+            "name": "雅化集团",
             "family": "趋势",
             "points": 58,
             "pending": true,
@@ -2781,8 +2478,8 @@
         ]
       },
       {
-        "code": "600702",
-        "name": "舍得酒业",
+        "code": "003029",
+        "name": "吉大正元",
         "score": 58,
         "pending": true,
         "families": {
@@ -2791,12 +2488,12 @@
         "bonus": 0,
         "evidence": [
           {
-            "code": "600702",
-            "name": "舍得酒业",
+            "code": "003029",
+            "name": "吉大正元",
             "family": "趋势",
             "points": 58,
             "pending": true,
-            "rank": 24,
+            "rank": 15,
             "source": "top/v3",
             "route": null,
             "detail": {}
@@ -2804,8 +2501,8 @@
         ]
       },
       {
-        "code": "600809",
-        "name": "山西汾酒",
+        "code": "600343",
+        "name": "航天动力",
         "score": 58,
         "pending": true,
         "families": {
@@ -2814,12 +2511,12 @@
         "bonus": 0,
         "evidence": [
           {
-            "code": "600809",
-            "name": "山西汾酒",
+            "code": "600343",
+            "name": "航天动力",
             "family": "趋势",
             "points": 58,
             "pending": true,
-            "rank": 6,
+            "rank": 21,
             "source": "top/v3",
             "route": null,
             "detail": {}
@@ -2827,8 +2524,8 @@
         ]
       },
       {
-        "code": "601933",
-        "name": "永辉超市",
+        "code": "600728",
+        "name": "佳都科技",
         "score": 58,
         "pending": true,
         "families": {
@@ -2837,34 +2534,80 @@
         "bonus": 0,
         "evidence": [
           {
-            "code": "601933",
-            "name": "永辉超市",
+            "code": "600728",
+            "name": "佳都科技",
             "family": "趋势",
             "points": 58,
             "pending": true,
-            "rank": 20,
+            "rank": 23,
+            "source": "top/v3",
+            "route": null,
+            "detail": {}
+          }
+        ]
+      },
+      {
+        "code": "600839",
+        "name": "四川长虹",
+        "score": 58,
+        "pending": true,
+        "families": {
+          "趋势": 58
+        },
+        "bonus": 0,
+        "evidence": [
+          {
+            "code": "600839",
+            "name": "四川长虹",
+            "family": "趋势",
+            "points": 58,
+            "pending": true,
+            "rank": 7,
+            "source": "top/v3",
+            "route": null,
+            "detail": {}
+          }
+        ]
+      },
+      {
+        "code": "600895",
+        "name": "张江高科",
+        "score": 58,
+        "pending": true,
+        "families": {
+          "趋势": 58
+        },
+        "bonus": 0,
+        "evidence": [
+          {
+            "code": "600895",
+            "name": "张江高科",
+            "family": "趋势",
+            "points": 58,
+            "pending": true,
+            "rank": 16,
             "source": "top/v3",
             "route": null,
             "detail": {}
           },
           {
-            "code": "601933",
-            "name": "永辉超市",
+            "code": "600895",
+            "name": "张江高科",
             "family": "S9股票",
             "points": 61,
             "pending": false,
-            "rank": 11,
+            "rank": 10,
             "source": "s9-duoyinzi/champion",
             "route": null,
             "detail": {
-              "score": 9.086260532133663
+              "score": 9.230292140131382
             }
           }
         ]
       },
       {
-        "code": "603000",
-        "name": "人民网",
+        "code": "600967",
+        "name": "内蒙一机",
         "score": 58,
         "pending": true,
         "families": {
@@ -2873,12 +2616,12 @@
         "bonus": 0,
         "evidence": [
           {
-            "code": "603000",
-            "name": "人民网",
+            "code": "600967",
+            "name": "内蒙一机",
             "family": "趋势",
             "points": 58,
             "pending": true,
-            "rank": 16,
+            "rank": 22,
             "source": "top/v3",
             "route": null,
             "detail": {}
@@ -2901,7 +2644,7 @@
             "family": "趋势",
             "points": 58,
             "pending": true,
-            "rank": 7,
+            "rank": 9,
             "source": "top/v3",
             "route": null,
             "detail": {}
@@ -2909,8 +2652,8 @@
         ]
       },
       {
-        "code": "603061",
-        "name": "金海通",
+        "code": "605318",
+        "name": "法狮龙",
         "score": 58,
         "pending": true,
         "families": {
@@ -2919,81 +2662,12 @@
         "bonus": 0,
         "evidence": [
           {
-            "code": "603061",
-            "name": "金海通",
+            "code": "605318",
+            "name": "法狮龙",
             "family": "趋势",
             "points": 58,
             "pending": true,
-            "rank": 21,
-            "source": "top/v3",
-            "route": null,
-            "detail": {}
-          }
-        ]
-      },
-      {
-        "code": "603067",
-        "name": "振华股份",
-        "score": 58,
-        "pending": true,
-        "families": {
-          "趋势": 58
-        },
-        "bonus": 0,
-        "evidence": [
-          {
-            "code": "603067",
-            "name": "振华股份",
-            "family": "趋势",
-            "points": 58,
-            "pending": true,
-            "rank": 26,
-            "source": "top/v3",
-            "route": null,
-            "detail": {}
-          }
-        ]
-      },
-      {
-        "code": "603633",
-        "name": "徕木股份",
-        "score": 58,
-        "pending": true,
-        "families": {
-          "趋势": 58
-        },
-        "bonus": 0,
-        "evidence": [
-          {
-            "code": "603633",
-            "name": "徕木股份",
-            "family": "趋势",
-            "points": 58,
-            "pending": true,
-            "rank": 14,
-            "source": "top/v3",
-            "route": null,
-            "detail": {}
-          }
-        ]
-      },
-      {
-        "code": "603687",
-        "name": "大胜达",
-        "score": 58,
-        "pending": true,
-        "families": {
-          "趋势": 58
-        },
-        "bonus": 0,
-        "evidence": [
-          {
-            "code": "603687",
-            "name": "大胜达",
-            "family": "趋势",
-            "points": 58,
-            "pending": true,
-            "rank": 11,
+            "rank": 6,
             "source": "top/v3",
             "route": null,
             "detail": {}
@@ -3003,8 +2677,88 @@
     ],
     "watch": [
       {
-        "code": "000721",
-        "name": "西安饮食",
+        "code": "688826",
+        "name": "频准激光",
+        "score": 88,
+        "pending": false,
+        "families": {
+          "机构": 78,
+          "S9股票": 61
+        },
+        "bonus": 10,
+        "evidence": [
+          {
+            "code": "688826",
+            "name": "频准激光",
+            "family": "机构",
+            "points": 78,
+            "pending": false,
+            "rank": null,
+            "source": "top/lh",
+            "route": null,
+            "detail": {
+              "qualifying_amount_yuan": 250884860.61,
+              "volume_tag": "待核验：有效日线不足或窗口缺档"
+            }
+          },
+          {
+            "code": "688826",
+            "name": "频准激光",
+            "family": "S9股票",
+            "points": 61,
+            "pending": false,
+            "rank": 17,
+            "source": "s9-duoyinzi/champion",
+            "route": null,
+            "detail": {
+              "score": 8.21201450125293
+            }
+          },
+          {
+            "code": "688826",
+            "name": "频准激光",
+            "family": "S9股票",
+            "points": 61,
+            "pending": false,
+            "rank": 14,
+            "source": "s9-duoyinzi/runner",
+            "route": null,
+            "detail": {
+              "score": 10.81677086341516
+            }
+          }
+        ]
+      },
+      {
+        "code": "600356",
+        "name": "恒丰纸业",
+        "score": 75,
+        "pending": false,
+        "families": {
+          "机构": 75
+        },
+        "bonus": 0,
+        "evidence": [
+          {
+            "code": "600356",
+            "name": "恒丰纸业",
+            "family": "机构",
+            "points": 75,
+            "pending": false,
+            "rank": null,
+            "source": "top/lh",
+            "route": null,
+            "detail": {
+              "qualifying_amount_yuan": 33998153.07,
+              "volume_ratio_20": 3.9613119797106626,
+              "volume_tag": "未通过：量比≥3"
+            }
+          }
+        ]
+      },
+      {
+        "code": "002096",
+        "name": "易普力",
         "score": 72,
         "pending": false,
         "families": {
@@ -3013,62 +2767,62 @@
         "bonus": 0,
         "evidence": [
           {
-            "code": "000721",
-            "name": "西安饮食",
+            "code": "002096",
+            "name": "易普力",
             "family": "趋势",
             "points": 72,
             "pending": false,
-            "rank": 2,
+            "rank": 3,
             "source": "zonghe/S2_1",
             "route": "观察",
             "detail": {
-              "score": 14.610905
+              "score": 13.727747
             }
           },
           {
-            "code": "000721",
-            "name": "西安饮食",
+            "code": "002096",
+            "name": "易普力",
             "family": "趋势",
             "points": 72,
             "pending": false,
-            "rank": 2,
+            "rank": 3,
             "source": "zonghe/S2_2",
             "route": "可复核",
             "detail": {
-              "score": 14.610905
+              "score": 13.727747
             }
           },
           {
-            "code": "000721",
-            "name": "西安饮食",
+            "code": "002096",
+            "name": "易普力",
             "family": "趋势",
             "points": 72,
             "pending": false,
-            "rank": 2,
+            "rank": 3,
             "source": "zonghe/S2_3",
             "route": "观察",
             "detail": {
-              "score": 14.247483
+              "score": 13.807891
             }
           },
           {
-            "code": "000721",
-            "name": "西安饮食",
+            "code": "002096",
+            "name": "易普力",
             "family": "趋势",
             "points": 72,
             "pending": false,
-            "rank": 2,
+            "rank": 3,
             "source": "zonghe/S2_4",
             "route": "观察",
             "detail": {
-              "score": 14.610905
+              "score": 13.727747
             }
           }
         ]
       },
       {
-        "code": "600505",
-        "name": "西昌电力",
+        "code": "603583",
+        "name": "捷昌驱动",
         "score": 68,
         "pending": false,
         "families": {
@@ -3077,34 +2831,34 @@
         "bonus": 0,
         "evidence": [
           {
-            "code": "600505",
-            "name": "西昌电力",
+            "code": "603583",
+            "name": "捷昌驱动",
             "family": "趋势",
             "points": 68,
             "pending": false,
-            "rank": 5,
+            "rank": 4,
             "source": "zonghe/S2_1",
             "route": "观察",
             "detail": {
-              "score": 12.44754
+              "score": 13.362811
             }
           },
           {
-            "code": "600505",
-            "name": "西昌电力",
+            "code": "603583",
+            "name": "捷昌驱动",
             "family": "趋势",
             "points": 68,
             "pending": false,
-            "rank": 5,
+            "rank": 4,
             "source": "zonghe/S2_2",
             "route": "可复核",
             "detail": {
-              "score": 12.44754
+              "score": 13.362811
             }
           },
           {
-            "code": "600505",
-            "name": "西昌电力",
+            "code": "603583",
+            "name": "捷昌驱动",
             "family": "趋势",
             "points": 68,
             "pending": false,
@@ -3112,27 +2866,27 @@
             "source": "zonghe/S2_3",
             "route": "观察",
             "detail": {
-              "score": 12.902075
+              "score": 13.348508
             }
           },
           {
-            "code": "600505",
-            "name": "西昌电力",
+            "code": "603583",
+            "name": "捷昌驱动",
             "family": "趋势",
             "points": 68,
             "pending": false,
-            "rank": 5,
+            "rank": 4,
             "source": "zonghe/S2_4",
             "route": "观察",
             "detail": {
-              "score": 12.44754
+              "score": 13.362811
             }
           }
         ]
       },
       {
-        "code": "002281",
-        "name": "光迅科技",
+        "code": "000426",
+        "name": "兴业银锡",
         "score": 61,
         "pending": false,
         "families": {
@@ -3141,23 +2895,23 @@
         "bonus": 0,
         "evidence": [
           {
-            "code": "002281",
-            "name": "光迅科技",
+            "code": "000426",
+            "name": "兴业银锡",
             "family": "S9股票",
             "points": 61,
             "pending": false,
-            "rank": 18,
-            "source": "s9-duoyinzi/runner",
+            "rank": 14,
+            "source": "s9-duoyinzi/champion",
             "route": null,
             "detail": {
-              "score": 10.232180280671022
+              "score": 8.668855928646042
             }
           }
         ]
       },
       {
-        "code": "002429",
-        "name": "兆驰股份",
+        "code": "002670",
+        "name": "国盛证券",
         "score": 61,
         "pending": false,
         "families": {
@@ -3166,21 +2920,108 @@
         "bonus": 0,
         "evidence": [
           {
-            "code": "002429",
-            "name": "兆驰股份",
+            "code": "002670",
+            "name": "国盛证券",
+            "family": "S9股票",
+            "points": 61,
+            "pending": false,
+            "rank": 8,
+            "source": "s9-duoyinzi/champion",
+            "route": null,
+            "detail": {
+              "score": 10.166040466080243
+            }
+          }
+        ]
+      },
+      {
+        "code": "600378",
+        "name": "昊华科技",
+        "score": 61,
+        "pending": false,
+        "families": {
+          "S9股票": 61
+        },
+        "bonus": 0,
+        "evidence": [
+          {
+            "code": "600378",
+            "name": "昊华科技",
             "family": "S9股票",
             "points": 61,
             "pending": false,
             "rank": 16,
+            "source": "s9-duoyinzi/runner",
+            "route": null,
+            "detail": {
+              "score": 10.25392060811755
+            }
+          }
+        ]
+      },
+      {
+        "code": "603486",
+        "name": "科沃斯",
+        "score": 61,
+        "pending": false,
+        "families": {
+          "S9股票": 61
+        },
+        "bonus": 0,
+        "evidence": [
+          {
+            "code": "603486",
+            "name": "科沃斯",
+            "family": "S9股票",
+            "points": 61,
+            "pending": false,
+            "rank": 19,
             "source": "s9-duoyinzi/champion",
             "route": null,
             "detail": {
-              "score": 8.491812861963632
+              "score": 8.060350640117274
             }
-          },
+          }
+        ]
+      },
+      {
+        "code": "688432",
+        "name": "有研硅",
+        "score": 61,
+        "pending": false,
+        "families": {
+          "S9股票": 61
+        },
+        "bonus": 0,
+        "evidence": [
           {
-            "code": "002429",
-            "name": "兆驰股份",
+            "code": "688432",
+            "name": "有研硅",
+            "family": "S9股票",
+            "points": 61,
+            "pending": false,
+            "rank": 18,
+            "source": "s9-duoyinzi/champion",
+            "route": null,
+            "detail": {
+              "score": 8.196250464724935
+            }
+          }
+        ]
+      },
+      {
+        "code": "688549",
+        "name": "中巨芯",
+        "score": 61,
+        "pending": false,
+        "families": {
+          "S9股票": 61
+        },
+        "bonus": 0,
+        "evidence": [
+          {
+            "code": "688549",
+            "name": "中巨芯",
             "family": "S9股票",
             "points": 61,
             "pending": false,
@@ -3188,14 +3029,14 @@
             "source": "s9-duoyinzi/runner",
             "route": null,
             "detail": {
-              "score": 10.394378488841587
+              "score": 10.02830790820099
             }
           }
         ]
       },
       {
-        "code": "301018",
-        "name": "申菱环境",
+        "code": "688828",
+        "name": "国仪公司",
         "score": 61,
         "pending": false,
         "families": {
@@ -3204,116 +3045,16 @@
         "bonus": 0,
         "evidence": [
           {
-            "code": "301018",
-            "name": "申菱环境",
+            "code": "688828",
+            "name": "国仪公司",
             "family": "S9股票",
             "points": 61,
             "pending": false,
-            "rank": 20,
-            "source": "s9-duoyinzi/champion",
-            "route": null,
-            "detail": {
-              "score": 7.844821099088889
-            }
-          }
-        ]
-      },
-      {
-        "code": "688147",
-        "name": "微导纳米",
-        "score": 61,
-        "pending": false,
-        "families": {
-          "S9股票": 61
-        },
-        "bonus": 0,
-        "evidence": [
-          {
-            "code": "688147",
-            "name": "微导纳米",
-            "family": "S9股票",
-            "points": 61,
-            "pending": false,
-            "rank": 14,
+            "rank": 11,
             "source": "s9-duoyinzi/runner",
             "route": null,
             "detail": {
-              "score": 11.695337735622275
-            }
-          }
-        ]
-      },
-      {
-        "code": "688343",
-        "name": "云天励飞",
-        "score": 61,
-        "pending": false,
-        "families": {
-          "S9股票": 61
-        },
-        "bonus": 0,
-        "evidence": [
-          {
-            "code": "688343",
-            "name": "云天励飞",
-            "family": "S9股票",
-            "points": 61,
-            "pending": false,
-            "rank": 19,
-            "source": "s9-duoyinzi/runner",
-            "route": null,
-            "detail": {
-              "score": 9.887595145301646
-            }
-          }
-        ]
-      },
-      {
-        "code": "688629",
-        "name": "华丰科技",
-        "score": 61,
-        "pending": false,
-        "families": {
-          "S9股票": 61
-        },
-        "bonus": 0,
-        "evidence": [
-          {
-            "code": "688629",
-            "name": "华丰科技",
-            "family": "S9股票",
-            "points": 61,
-            "pending": false,
-            "rank": 9,
-            "source": "s9-duoyinzi/champion",
-            "route": null,
-            "detail": {
-              "score": 9.764948465014474
-            }
-          }
-        ]
-      },
-      {
-        "code": "688630",
-        "name": "芯碁微装",
-        "score": 61,
-        "pending": false,
-        "families": {
-          "S9股票": 61
-        },
-        "bonus": 0,
-        "evidence": [
-          {
-            "code": "688630",
-            "name": "芯碁微装",
-            "family": "S9股票",
-            "points": 61,
-            "pending": false,
-            "rank": 10,
-            "source": "s9-duoyinzi/champion",
-            "route": null,
-            "detail": {
-              "score": 9.349800789888015
+              "score": 11.312412553252159
             }
           }
         ]
