@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-18",
-  "next_session": "2026-12-21",
+  "date": "2026-12-21",
+  "next_session": "2026-12-22",
   "status": "partial",
   "scoring_version": "v1",
   "sources": {
@@ -13,8 +13,8 @@
   "boards": {
     "pending": [
       {
-        "code": "002031",
-        "name": "巨轮智能",
+        "code": "002212",
+        "name": "天融信",
         "score": 82,
         "pending": true,
         "families": {
@@ -24,8 +24,8 @@
         "bonus": 10,
         "evidence": [
           {
-            "code": "002031",
-            "name": "巨轮智能",
+            "code": "002212",
+            "name": "天融信",
             "family": "P2",
             "points": 61,
             "pending": true,
@@ -35,8 +35,8 @@
             "detail": {}
           },
           {
-            "code": "002031",
-            "name": "巨轮智能",
+            "code": "002212",
+            "name": "天融信",
             "family": "BF/G3",
             "points": 69,
             "pending": true,
@@ -48,8 +48,8 @@
             }
           },
           {
-            "code": "002031",
-            "name": "巨轮智能",
+            "code": "002212",
+            "name": "天融信",
             "family": "BF/G3",
             "points": 72,
             "pending": true,
@@ -63,8 +63,8 @@
         ]
       },
       {
-        "code": "603360",
-        "name": "百傲化学",
+        "code": "600571",
+        "name": "信雅达",
         "score": 79,
         "pending": true,
         "families": {
@@ -74,8 +74,8 @@
         "bonus": 10,
         "evidence": [
           {
-            "code": "603360",
-            "name": "百傲化学",
+            "code": "600571",
+            "name": "信雅达",
             "family": "P2",
             "points": 61,
             "pending": true,
@@ -85,8 +85,8 @@
             "detail": {}
           },
           {
-            "code": "603360",
-            "name": "百傲化学",
+            "code": "600571",
+            "name": "信雅达",
             "family": "BF/G3",
             "points": 69,
             "pending": true,
@@ -98,8 +98,8 @@
             }
           },
           {
-            "code": "603360",
-            "name": "百傲化学",
+            "code": "600571",
+            "name": "信雅达",
             "family": "BF/G3",
             "points": 68,
             "pending": true,
@@ -113,8 +113,8 @@
         ]
       },
       {
-        "code": "000881",
-        "name": "中广核技",
+        "code": "002045",
+        "name": "国光电器",
         "score": 76,
         "pending": true,
         "families": {
@@ -123,8 +123,8 @@
         "bonus": 0,
         "evidence": [
           {
-            "code": "000881",
-            "name": "中广核技",
+            "code": "002045",
+            "name": "国光电器",
             "family": "趋势",
             "points": 76,
             "pending": false,
@@ -132,12 +132,12 @@
             "source": "zonghe/S2_1",
             "route": "观察",
             "detail": {
-              "score": 16.699303
+              "score": 15.950691
             }
           },
           {
-            "code": "000881",
-            "name": "中广核技",
+            "code": "002045",
+            "name": "国光电器",
             "family": "趋势",
             "points": 76,
             "pending": true,
@@ -145,12 +145,12 @@
             "source": "zonghe/S2_2",
             "route": "可复核",
             "detail": {
-              "score": 16.699303
+              "score": 15.950691
             }
           },
           {
-            "code": "000881",
-            "name": "中广核技",
+            "code": "002045",
+            "name": "国光电器",
             "family": "趋势",
             "points": 76,
             "pending": false,
@@ -158,12 +158,12 @@
             "source": "zonghe/S2_3",
             "route": "观察",
             "detail": {
-              "score": 14.982859
+              "score": 15.788772
             }
           },
           {
-            "code": "000881",
-            "name": "中广核技",
+            "code": "002045",
+            "name": "国光电器",
             "family": "趋势",
             "points": 76,
             "pending": false,
@@ -171,296 +171,38 @@
             "source": "zonghe/S2_4",
             "route": "观察",
             "detail": {
-              "score": 16.699303
+              "score": 15.950691
             }
-          }
-        ]
-      },
-      {
-        "code": "000566",
-        "name": "海南海药",
-        "score": 61,
-        "pending": true,
-        "families": {
-          "P2": 61
-        },
-        "bonus": 0,
-        "evidence": [
-          {
-            "code": "000566",
-            "name": "海南海药",
-            "family": "P2",
-            "points": 61,
-            "pending": true,
-            "rank": null,
-            "source": "zonghe/P2",
-            "route": "待缺口",
-            "detail": {}
-          }
-        ]
-      },
-      {
-        "code": "000572",
-        "name": "海马汽车",
-        "score": 61,
-        "pending": true,
-        "families": {
-          "P2": 61
-        },
-        "bonus": 0,
-        "evidence": [
-          {
-            "code": "000572",
-            "name": "海马汽车",
-            "family": "P2",
-            "points": 61,
-            "pending": true,
-            "rank": null,
-            "source": "zonghe/P2",
-            "route": "待缺口",
-            "detail": {}
-          }
-        ]
-      },
-      {
-        "code": "000635",
-        "name": "英力特",
-        "score": 61,
-        "pending": true,
-        "families": {
-          "P2": 61
-        },
-        "bonus": 0,
-        "evidence": [
-          {
-            "code": "000635",
-            "name": "英力特",
-            "family": "P2",
-            "points": 61,
-            "pending": true,
-            "rank": null,
-            "source": "zonghe/P2",
-            "route": "待缺口",
-            "detail": {}
-          }
-        ]
-      },
-      {
-        "code": "000796",
-        "name": "凯撒旅业",
-        "score": 61,
-        "pending": true,
-        "families": {
-          "P2": 61
-        },
-        "bonus": 0,
-        "evidence": [
-          {
-            "code": "000796",
-            "name": "凯撒旅业",
-            "family": "P2",
-            "points": 61,
-            "pending": true,
-            "rank": null,
-            "source": "zonghe/P2",
-            "route": "待缺口",
-            "detail": {}
-          }
-        ]
-      },
-      {
-        "code": "000888",
-        "name": "峨眉山A",
-        "score": 61,
-        "pending": true,
-        "families": {
-          "P2": 61
-        },
-        "bonus": 0,
-        "evidence": [
-          {
-            "code": "000888",
-            "name": "峨眉山A",
-            "family": "P2",
-            "points": 61,
-            "pending": true,
-            "rank": null,
-            "source": "zonghe/P2",
-            "route": "待缺口",
-            "detail": {}
-          }
-        ]
-      },
-      {
-        "code": "000955",
-        "name": "欣龙控股",
-        "score": 61,
-        "pending": true,
-        "families": {
-          "P2": 61
-        },
-        "bonus": 0,
-        "evidence": [
-          {
-            "code": "000955",
-            "name": "欣龙控股",
-            "family": "P2",
-            "points": 61,
-            "pending": true,
-            "rank": null,
-            "source": "zonghe/P2",
-            "route": "待缺口",
-            "detail": {}
-          }
-        ]
-      },
-      {
-        "code": "002005",
-        "name": "德豪润达",
-        "score": 61,
-        "pending": true,
-        "families": {
-          "P2": 61
-        },
-        "bonus": 0,
-        "evidence": [
-          {
-            "code": "002005",
-            "name": "德豪润达",
-            "family": "P2",
-            "points": 61,
-            "pending": true,
-            "rank": null,
-            "source": "zonghe/P2",
-            "route": "待缺口",
-            "detail": {}
-          }
-        ]
-      },
-      {
-        "code": "002163",
-        "name": "海南发展",
-        "score": 61,
-        "pending": true,
-        "families": {
-          "P2": 61
-        },
-        "bonus": 0,
-        "evidence": [
-          {
-            "code": "002163",
-            "name": "海南发展",
-            "family": "P2",
-            "points": 61,
-            "pending": true,
-            "rank": null,
-            "source": "zonghe/P2",
-            "route": "待缺口",
-            "detail": {}
-          }
-        ]
-      },
-      {
-        "code": "002255",
-        "name": "海陆重工",
-        "score": 61,
-        "pending": true,
-        "families": {
-          "P2": 61
-        },
-        "bonus": 0,
-        "evidence": [
-          {
-            "code": "002255",
-            "name": "海陆重工",
-            "family": "P2",
-            "points": 61,
-            "pending": true,
-            "rank": null,
-            "source": "zonghe/P2",
-            "route": "待缺口",
-            "detail": {}
-          }
-        ]
-      },
-      {
-        "code": "002258",
-        "name": "利尔化学",
-        "score": 61,
-        "pending": true,
-        "families": {
-          "P2": 61
-        },
-        "bonus": 0,
-        "evidence": [
-          {
-            "code": "002258",
-            "name": "利尔化学",
-            "family": "P2",
-            "points": 61,
-            "pending": true,
-            "rank": null,
-            "source": "zonghe/P2",
-            "route": "待缺口",
-            "detail": {}
           },
           {
-            "code": "002258",
-            "name": "利尔化学",
-            "family": "趋势",
-            "points": 68,
+            "code": "002045",
+            "name": "国光电器",
+            "family": "HGB",
+            "points": 65,
             "pending": false,
-            "rank": 4,
-            "source": "zonghe/S2_1",
-            "route": "观察",
+            "rank": 2,
+            "source": "zonghe/HGB",
+            "route": "仅观察",
             "detail": {
-              "score": 13.341151
+              "score": 0.030559
             }
           },
           {
-            "code": "002258",
-            "name": "利尔化学",
+            "code": "002045",
+            "name": "国光电器",
             "family": "趋势",
-            "points": 68,
+            "points": 70,
             "pending": false,
-            "rank": 4,
-            "source": "zonghe/S2_2",
-            "route": "可复核",
-            "detail": {
-              "score": 13.341151
-            }
-          },
-          {
-            "code": "002258",
-            "name": "利尔化学",
-            "family": "趋势",
-            "points": 68,
-            "pending": false,
-            "rank": 5,
-            "source": "zonghe/S2_3",
-            "route": "观察",
-            "detail": {
-              "score": 13.322903
-            }
-          },
-          {
-            "code": "002258",
-            "name": "利尔化学",
-            "family": "趋势",
-            "points": 68,
-            "pending": false,
-            "rank": 4,
-            "source": "zonghe/S2_4",
-            "route": "观察",
-            "detail": {
-              "score": 13.341151
-            }
+            "rank": 1,
+            "source": "top/v3",
+            "route": null,
+            "detail": {}
           }
         ]
       },
       {
-        "code": "002565",
-        "name": "顺灏股份",
+        "code": "000066",
+        "name": "中国长城",
         "score": 61,
         "pending": true,
         "families": {
@@ -469,8 +211,192 @@
         "bonus": 0,
         "evidence": [
           {
-            "code": "002565",
-            "name": "顺灏股份",
+            "code": "000066",
+            "name": "中国长城",
+            "family": "P2",
+            "points": 61,
+            "pending": true,
+            "rank": null,
+            "source": "zonghe/P2",
+            "route": "待缺口",
+            "detail": {}
+          }
+        ]
+      },
+      {
+        "code": "000555",
+        "name": "神州信息",
+        "score": 61,
+        "pending": true,
+        "families": {
+          "P2": 61
+        },
+        "bonus": 0,
+        "evidence": [
+          {
+            "code": "000555",
+            "name": "神州信息",
+            "family": "P2",
+            "points": 61,
+            "pending": true,
+            "rank": null,
+            "source": "zonghe/P2",
+            "route": "待缺口",
+            "detail": {}
+          }
+        ]
+      },
+      {
+        "code": "001311",
+        "name": "多利科技",
+        "score": 61,
+        "pending": true,
+        "families": {
+          "P2": 61
+        },
+        "bonus": 0,
+        "evidence": [
+          {
+            "code": "001311",
+            "name": "多利科技",
+            "family": "P2",
+            "points": 61,
+            "pending": true,
+            "rank": null,
+            "source": "zonghe/P2",
+            "route": "待缺口",
+            "detail": {}
+          }
+        ]
+      },
+      {
+        "code": "001326",
+        "name": "联域股份",
+        "score": 61,
+        "pending": true,
+        "families": {
+          "P2": 61
+        },
+        "bonus": 0,
+        "evidence": [
+          {
+            "code": "001326",
+            "name": "联域股份",
+            "family": "P2",
+            "points": 61,
+            "pending": true,
+            "rank": null,
+            "source": "zonghe/P2",
+            "route": "待缺口",
+            "detail": {}
+          }
+        ]
+      },
+      {
+        "code": "002021",
+        "name": "中捷资源",
+        "score": 61,
+        "pending": true,
+        "families": {
+          "P2": 61
+        },
+        "bonus": 0,
+        "evidence": [
+          {
+            "code": "002021",
+            "name": "中捷资源",
+            "family": "P2",
+            "points": 61,
+            "pending": true,
+            "rank": null,
+            "source": "zonghe/P2",
+            "route": "待缺口",
+            "detail": {}
+          }
+        ]
+      },
+      {
+        "code": "002131",
+        "name": "利欧股份",
+        "score": 61,
+        "pending": true,
+        "families": {
+          "P2": 61
+        },
+        "bonus": 0,
+        "evidence": [
+          {
+            "code": "002131",
+            "name": "利欧股份",
+            "family": "P2",
+            "points": 61,
+            "pending": true,
+            "rank": null,
+            "source": "zonghe/P2",
+            "route": "待缺口",
+            "detail": {}
+          }
+        ]
+      },
+      {
+        "code": "002139",
+        "name": "拓邦股份",
+        "score": 61,
+        "pending": true,
+        "families": {
+          "P2": 61
+        },
+        "bonus": 0,
+        "evidence": [
+          {
+            "code": "002139",
+            "name": "拓邦股份",
+            "family": "P2",
+            "points": 61,
+            "pending": true,
+            "rank": null,
+            "source": "zonghe/P2",
+            "route": "待缺口",
+            "detail": {}
+          }
+        ]
+      },
+      {
+        "code": "002317",
+        "name": "众生药业",
+        "score": 61,
+        "pending": true,
+        "families": {
+          "P2": 61
+        },
+        "bonus": 0,
+        "evidence": [
+          {
+            "code": "002317",
+            "name": "众生药业",
+            "family": "P2",
+            "points": 61,
+            "pending": true,
+            "rank": null,
+            "source": "zonghe/P2",
+            "route": "待缺口",
+            "detail": {}
+          }
+        ]
+      },
+      {
+        "code": "002432",
+        "name": "九安医疗",
+        "score": 61,
+        "pending": true,
+        "families": {
+          "P2": 61
+        },
+        "bonus": 0,
+        "evidence": [
+          {
+            "code": "002432",
+            "name": "九安医疗",
             "family": "P2",
             "points": 61,
             "pending": true,
@@ -480,8 +406,8 @@
             "detail": {}
           },
           {
-            "code": "002565",
-            "name": "顺灏股份",
+            "code": "002432",
+            "name": "九安医疗",
             "family": "趋势",
             "points": 66,
             "pending": false,
@@ -493,8 +419,8 @@
         ]
       },
       {
-        "code": "002609",
-        "name": "捷顺科技",
+        "code": "002439",
+        "name": "启明星辰",
         "score": 61,
         "pending": true,
         "families": {
@@ -503,8 +429,8 @@
         "bonus": 0,
         "evidence": [
           {
-            "code": "002609",
-            "name": "捷顺科技",
+            "code": "002439",
+            "name": "启明星辰",
             "family": "P2",
             "points": 61,
             "pending": true,
@@ -516,8 +442,8 @@
         ]
       },
       {
-        "code": "002617",
-        "name": "露笑科技",
+        "code": "002482",
+        "name": "广田集团",
         "score": 61,
         "pending": true,
         "families": {
@@ -526,8 +452,284 @@
         "bonus": 0,
         "evidence": [
           {
-            "code": "002617",
-            "name": "露笑科技",
+            "code": "002482",
+            "name": "广田集团",
+            "family": "P2",
+            "points": 61,
+            "pending": true,
+            "rank": null,
+            "source": "zonghe/P2",
+            "route": "待缺口",
+            "detail": {}
+          }
+        ]
+      },
+      {
+        "code": "002491",
+        "name": "通鼎互联",
+        "score": 61,
+        "pending": true,
+        "families": {
+          "P2": 61
+        },
+        "bonus": 0,
+        "evidence": [
+          {
+            "code": "002491",
+            "name": "通鼎互联",
+            "family": "P2",
+            "points": 61,
+            "pending": true,
+            "rank": null,
+            "source": "zonghe/P2",
+            "route": "待缺口",
+            "detail": {}
+          }
+        ]
+      },
+      {
+        "code": "002506",
+        "name": "协鑫集成",
+        "score": 61,
+        "pending": true,
+        "families": {
+          "P2": 61
+        },
+        "bonus": 0,
+        "evidence": [
+          {
+            "code": "002506",
+            "name": "协鑫集成",
+            "family": "P2",
+            "points": 61,
+            "pending": true,
+            "rank": null,
+            "source": "zonghe/P2",
+            "route": "待缺口",
+            "detail": {}
+          }
+        ]
+      },
+      {
+        "code": "002530",
+        "name": "金财互联",
+        "score": 61,
+        "pending": true,
+        "families": {
+          "P2": 61
+        },
+        "bonus": 0,
+        "evidence": [
+          {
+            "code": "002530",
+            "name": "金财互联",
+            "family": "P2",
+            "points": 61,
+            "pending": true,
+            "rank": null,
+            "source": "zonghe/P2",
+            "route": "待缺口",
+            "detail": {}
+          }
+        ]
+      },
+      {
+        "code": "002878",
+        "name": "元隆雅图",
+        "score": 61,
+        "pending": true,
+        "families": {
+          "P2": 61
+        },
+        "bonus": 0,
+        "evidence": [
+          {
+            "code": "002878",
+            "name": "元隆雅图",
+            "family": "P2",
+            "points": 61,
+            "pending": true,
+            "rank": null,
+            "source": "zonghe/P2",
+            "route": "待缺口",
+            "detail": {}
+          }
+        ]
+      },
+      {
+        "code": "002903",
+        "name": "宇环数控",
+        "score": 61,
+        "pending": true,
+        "families": {
+          "P2": 61
+        },
+        "bonus": 0,
+        "evidence": [
+          {
+            "code": "002903",
+            "name": "宇环数控",
+            "family": "P2",
+            "points": 61,
+            "pending": true,
+            "rank": null,
+            "source": "zonghe/P2",
+            "route": "待缺口",
+            "detail": {}
+          }
+        ]
+      },
+      {
+        "code": "002912",
+        "name": "中新赛克",
+        "score": 61,
+        "pending": true,
+        "families": {
+          "P2": 61
+        },
+        "bonus": 0,
+        "evidence": [
+          {
+            "code": "002912",
+            "name": "中新赛克",
+            "family": "P2",
+            "points": 61,
+            "pending": true,
+            "rank": null,
+            "source": "zonghe/P2",
+            "route": "待缺口",
+            "detail": {}
+          }
+        ]
+      },
+      {
+        "code": "002987",
+        "name": "京北方",
+        "score": 61,
+        "pending": true,
+        "families": {
+          "P2": 61
+        },
+        "bonus": 0,
+        "evidence": [
+          {
+            "code": "002987",
+            "name": "京北方",
+            "family": "P2",
+            "points": 61,
+            "pending": true,
+            "rank": null,
+            "source": "zonghe/P2",
+            "route": "待缺口",
+            "detail": {}
+          }
+        ]
+      },
+      {
+        "code": "003004",
+        "name": "声迅股份",
+        "score": 61,
+        "pending": true,
+        "families": {
+          "P2": 61
+        },
+        "bonus": 0,
+        "evidence": [
+          {
+            "code": "003004",
+            "name": "声迅股份",
+            "family": "P2",
+            "points": 61,
+            "pending": true,
+            "rank": null,
+            "source": "zonghe/P2",
+            "route": "待缺口",
+            "detail": {}
+          }
+        ]
+      },
+      {
+        "code": "003029",
+        "name": "吉大正元",
+        "score": 61,
+        "pending": true,
+        "families": {
+          "P2": 61
+        },
+        "bonus": 0,
+        "evidence": [
+          {
+            "code": "003029",
+            "name": "吉大正元",
+            "family": "P2",
+            "points": 61,
+            "pending": true,
+            "rank": null,
+            "source": "zonghe/P2",
+            "route": "待缺口",
+            "detail": {}
+          }
+        ]
+      },
+      {
+        "code": "600391",
+        "name": "航发科技",
+        "score": 61,
+        "pending": true,
+        "families": {
+          "P2": 61
+        },
+        "bonus": 0,
+        "evidence": [
+          {
+            "code": "600391",
+            "name": "航发科技",
+            "family": "P2",
+            "points": 61,
+            "pending": true,
+            "rank": null,
+            "source": "zonghe/P2",
+            "route": "待缺口",
+            "detail": {}
+          }
+        ]
+      },
+      {
+        "code": "600446",
+        "name": "金证股份",
+        "score": 61,
+        "pending": true,
+        "families": {
+          "P2": 61
+        },
+        "bonus": 0,
+        "evidence": [
+          {
+            "code": "600446",
+            "name": "金证股份",
+            "family": "P2",
+            "points": 61,
+            "pending": true,
+            "rank": null,
+            "source": "zonghe/P2",
+            "route": "待缺口",
+            "detail": {}
+          }
+        ]
+      },
+      {
+        "code": "600611",
+        "name": "大众交通",
+        "score": 61,
+        "pending": true,
+        "families": {
+          "P2": 61
+        },
+        "bonus": 0,
+        "evidence": [
+          {
+            "code": "600611",
+            "name": "大众交通",
             "family": "P2",
             "points": 61,
             "pending": true,
@@ -537,21 +739,62 @@
             "detail": {}
           },
           {
-            "code": "002617",
-            "name": "露笑科技",
+            "code": "600611",
+            "name": "大众交通",
             "family": "趋势",
-            "points": 62,
+            "points": 72,
             "pending": false,
-            "rank": 4,
-            "source": "top/v3",
-            "route": null,
-            "detail": {}
+            "rank": 2,
+            "source": "zonghe/S2_1",
+            "route": "观察",
+            "detail": {
+              "score": 12.295781
+            }
+          },
+          {
+            "code": "600611",
+            "name": "大众交通",
+            "family": "趋势",
+            "points": 72,
+            "pending": false,
+            "rank": 2,
+            "source": "zonghe/S2_2",
+            "route": "可复核",
+            "detail": {
+              "score": 12.295781
+            }
+          },
+          {
+            "code": "600611",
+            "name": "大众交通",
+            "family": "趋势",
+            "points": 72,
+            "pending": false,
+            "rank": 2,
+            "source": "zonghe/S2_3",
+            "route": "观察",
+            "detail": {
+              "score": 12.313818
+            }
+          },
+          {
+            "code": "600611",
+            "name": "大众交通",
+            "family": "趋势",
+            "points": 72,
+            "pending": false,
+            "rank": 2,
+            "source": "zonghe/S2_4",
+            "route": "观察",
+            "detail": {
+              "score": 12.295781
+            }
           }
         ]
       },
       {
-        "code": "002682",
-        "name": "龙洲股份",
+        "code": "600650",
+        "name": "锦江在线",
         "score": 61,
         "pending": true,
         "families": {
@@ -560,8 +803,8 @@
         "bonus": 0,
         "evidence": [
           {
-            "code": "002682",
-            "name": "龙洲股份",
+            "code": "600650",
+            "name": "锦江在线",
             "family": "P2",
             "points": 61,
             "pending": true,
@@ -573,8 +816,8 @@
         ]
       },
       {
-        "code": "002693",
-        "name": "双成药业",
+        "code": "601595",
+        "name": "上海电影",
         "score": 61,
         "pending": true,
         "families": {
@@ -583,8 +826,8 @@
         "bonus": 0,
         "evidence": [
           {
-            "code": "002693",
-            "name": "双成药业",
+            "code": "601595",
+            "name": "上海电影",
             "family": "P2",
             "points": 61,
             "pending": true,
@@ -596,8 +839,8 @@
         ]
       },
       {
-        "code": "002696",
-        "name": "百洋股份",
+        "code": "603039",
+        "name": "泛微网络",
         "score": 61,
         "pending": true,
         "families": {
@@ -606,8 +849,83 @@
         "bonus": 0,
         "evidence": [
           {
-            "code": "002696",
-            "name": "百洋股份",
+            "code": "603039",
+            "name": "泛微网络",
+            "family": "P2",
+            "points": 61,
+            "pending": true,
+            "rank": null,
+            "source": "zonghe/P2",
+            "route": "待缺口",
+            "detail": {}
+          },
+          {
+            "code": "603039",
+            "name": "泛微网络",
+            "family": "趋势",
+            "points": 72,
+            "pending": false,
+            "rank": 3,
+            "source": "zonghe/S2_1",
+            "route": "观察",
+            "detail": {
+              "score": 11.140156
+            }
+          },
+          {
+            "code": "603039",
+            "name": "泛微网络",
+            "family": "趋势",
+            "points": 72,
+            "pending": false,
+            "rank": 3,
+            "source": "zonghe/S2_2",
+            "route": "可复核",
+            "detail": {
+              "score": 11.140156
+            }
+          },
+          {
+            "code": "603039",
+            "name": "泛微网络",
+            "family": "趋势",
+            "points": 72,
+            "pending": false,
+            "rank": 3,
+            "source": "zonghe/S2_3",
+            "route": "观察",
+            "detail": {
+              "score": 10.823628
+            }
+          },
+          {
+            "code": "603039",
+            "name": "泛微网络",
+            "family": "趋势",
+            "points": 72,
+            "pending": false,
+            "rank": 3,
+            "source": "zonghe/S2_4",
+            "route": "观察",
+            "detail": {
+              "score": 11.140156
+            }
+          }
+        ]
+      },
+      {
+        "code": "603051",
+        "name": "鹿山新材",
+        "score": 61,
+        "pending": true,
+        "families": {
+          "P2": 61
+        },
+        "bonus": 0,
+        "evidence": [
+          {
+            "code": "603051",
+            "name": "鹿山新材",
             "family": "P2",
             "points": 61,
             "pending": true,
@@ -619,8 +937,8 @@
         ]
       },
       {
-        "code": "600658",
-        "name": "电子城",
+        "code": "603080",
+        "name": "新疆火炬",
         "score": 61,
         "pending": true,
         "families": {
@@ -629,8 +947,8 @@
         "bonus": 0,
         "evidence": [
           {
-            "code": "600658",
-            "name": "电子城",
+            "code": "603080",
+            "name": "新疆火炬",
             "family": "P2",
             "points": 61,
             "pending": true,
@@ -642,8 +960,8 @@
         ]
       },
       {
-        "code": "600868",
-        "name": "梅雁吉祥",
+        "code": "603108",
+        "name": "润达医疗",
         "score": 61,
         "pending": true,
         "families": {
@@ -652,8 +970,8 @@
         "bonus": 0,
         "evidence": [
           {
-            "code": "600868",
-            "name": "梅雁吉祥",
+            "code": "603108",
+            "name": "润达医疗",
             "family": "P2",
             "points": 61,
             "pending": true,
@@ -665,8 +983,8 @@
         ]
       },
       {
-        "code": "603109",
-        "name": "神驰机电",
+        "code": "603119",
+        "name": "浙江荣泰",
         "score": 61,
         "pending": true,
         "families": {
@@ -675,8 +993,8 @@
         "bonus": 0,
         "evidence": [
           {
-            "code": "603109",
-            "name": "神驰机电",
+            "code": "603119",
+            "name": "浙江荣泰",
             "family": "P2",
             "points": 61,
             "pending": true,
@@ -688,8 +1006,8 @@
         ]
       },
       {
-        "code": "603307",
-        "name": "扬州金泉",
+        "code": "603135",
+        "name": "中重科技",
         "score": 61,
         "pending": true,
         "families": {
@@ -698,8 +1016,8 @@
         "bonus": 0,
         "evidence": [
           {
-            "code": "603307",
-            "name": "扬州金泉",
+            "code": "603135",
+            "name": "中重科技",
             "family": "P2",
             "points": 61,
             "pending": true,
@@ -711,8 +1029,8 @@
         ]
       },
       {
-        "code": "603690",
-        "name": "至纯科技",
+        "code": "603232",
+        "name": "格尔软件",
         "score": 61,
         "pending": true,
         "families": {
@@ -721,8 +1039,8 @@
         "bonus": 0,
         "evidence": [
           {
-            "code": "603690",
-            "name": "至纯科技",
+            "code": "603232",
+            "name": "格尔软件",
             "family": "P2",
             "points": 61,
             "pending": true,
@@ -734,8 +1052,8 @@
         ]
       },
       {
-        "code": "605188",
-        "name": "国光连锁",
+        "code": "603293",
+        "name": "埃泰克",
         "score": 61,
         "pending": true,
         "families": {
@@ -744,8 +1062,244 @@
         "bonus": 0,
         "evidence": [
           {
-            "code": "605188",
-            "name": "国光连锁",
+            "code": "603293",
+            "name": "埃泰克",
+            "family": "P2",
+            "points": 61,
+            "pending": true,
+            "rank": null,
+            "source": "zonghe/P2",
+            "route": "待缺口",
+            "detail": {}
+          }
+        ]
+      },
+      {
+        "code": "603712",
+        "name": "七一二",
+        "score": 61,
+        "pending": true,
+        "families": {
+          "P2": 61
+        },
+        "bonus": 0,
+        "evidence": [
+          {
+            "code": "603712",
+            "name": "七一二",
+            "family": "P2",
+            "points": 61,
+            "pending": true,
+            "rank": null,
+            "source": "zonghe/P2",
+            "route": "待缺口",
+            "detail": {}
+          }
+        ]
+      },
+      {
+        "code": "603777",
+        "name": "来伊份",
+        "score": 61,
+        "pending": true,
+        "families": {
+          "P2": 61
+        },
+        "bonus": 0,
+        "evidence": [
+          {
+            "code": "603777",
+            "name": "来伊份",
+            "family": "P2",
+            "points": 61,
+            "pending": true,
+            "rank": null,
+            "source": "zonghe/P2",
+            "route": "待缺口",
+            "detail": {}
+          }
+        ]
+      },
+      {
+        "code": "603895",
+        "name": "天永智能",
+        "score": 61,
+        "pending": true,
+        "families": {
+          "P2": 61
+        },
+        "bonus": 0,
+        "evidence": [
+          {
+            "code": "603895",
+            "name": "天永智能",
+            "family": "P2",
+            "points": 61,
+            "pending": true,
+            "rank": null,
+            "source": "zonghe/P2",
+            "route": "待缺口",
+            "detail": {}
+          }
+        ]
+      },
+      {
+        "code": "603926",
+        "name": "铁流股份",
+        "score": 61,
+        "pending": true,
+        "families": {
+          "P2": 61
+        },
+        "bonus": 0,
+        "evidence": [
+          {
+            "code": "603926",
+            "name": "铁流股份",
+            "family": "P2",
+            "points": 61,
+            "pending": true,
+            "rank": null,
+            "source": "zonghe/P2",
+            "route": "待缺口",
+            "detail": {}
+          }
+        ]
+      },
+      {
+        "code": "603955",
+        "name": "灵动股份",
+        "score": 61,
+        "pending": true,
+        "families": {
+          "P2": 61
+        },
+        "bonus": 0,
+        "evidence": [
+          {
+            "code": "603955",
+            "name": "灵动股份",
+            "family": "P2",
+            "points": 61,
+            "pending": true,
+            "rank": null,
+            "source": "zonghe/P2",
+            "route": "待缺口",
+            "detail": {}
+          }
+        ]
+      },
+      {
+        "code": "603956",
+        "name": "威派格",
+        "score": 61,
+        "pending": true,
+        "families": {
+          "P2": 61
+        },
+        "bonus": 0,
+        "evidence": [
+          {
+            "code": "603956",
+            "name": "威派格",
+            "family": "P2",
+            "points": 61,
+            "pending": true,
+            "rank": null,
+            "source": "zonghe/P2",
+            "route": "待缺口",
+            "detail": {}
+          }
+        ]
+      },
+      {
+        "code": "605186",
+        "name": "健麾信息",
+        "score": 61,
+        "pending": true,
+        "families": {
+          "P2": 61
+        },
+        "bonus": 0,
+        "evidence": [
+          {
+            "code": "605186",
+            "name": "健麾信息",
+            "family": "P2",
+            "points": 61,
+            "pending": true,
+            "rank": null,
+            "source": "zonghe/P2",
+            "route": "待缺口",
+            "detail": {}
+          },
+          {
+            "code": "605186",
+            "name": "健麾信息",
+            "family": "趋势",
+            "points": 68,
+            "pending": false,
+            "rank": 5,
+            "source": "zonghe/S2_1",
+            "route": "观察",
+            "detail": {
+              "score": 10.294514
+            }
+          },
+          {
+            "code": "605186",
+            "name": "健麾信息",
+            "family": "趋势",
+            "points": 68,
+            "pending": false,
+            "rank": 5,
+            "source": "zonghe/S2_2",
+            "route": "可复核",
+            "detail": {
+              "score": 10.294514
+            }
+          },
+          {
+            "code": "605186",
+            "name": "健麾信息",
+            "family": "趋势",
+            "points": 68,
+            "pending": false,
+            "rank": 5,
+            "source": "zonghe/S2_3",
+            "route": "观察",
+            "detail": {
+              "score": 10.487624
+            }
+          },
+          {
+            "code": "605186",
+            "name": "健麾信息",
+            "family": "趋势",
+            "points": 68,
+            "pending": false,
+            "rank": 5,
+            "source": "zonghe/S2_4",
+            "route": "观察",
+            "detail": {
+              "score": 10.294514
+            }
+          }
+        ]
+      },
+      {
+        "code": "605577",
+        "name": "龙版传媒",
+        "score": 61,
+        "pending": true,
+        "families": {
+          "P2": 61
+        },
+        "bonus": 0,
+        "evidence": [
+          {
+            "code": "605577",
+            "name": "龙版传媒",
             "family": "P2",
             "points": 61,
             "pending": true,
@@ -759,84 +1313,32 @@
     ],
     "watch": [
       {
-        "code": "002045",
-        "name": "国光电器",
-        "score": 82,
+        "code": "000888",
+        "name": "峨眉山A",
+        "score": 76,
         "pending": false,
         "families": {
-          "趋势": 72,
-          "HGB": 69
+          "HGB": 65,
+          "趋势": 66
         },
         "bonus": 10,
         "evidence": [
           {
-            "code": "002045",
-            "name": "国光电器",
-            "family": "趋势",
-            "points": 72,
-            "pending": false,
-            "rank": 3,
-            "source": "zonghe/S2_1",
-            "route": "观察",
-            "detail": {
-              "score": 13.695203
-            }
-          },
-          {
-            "code": "002045",
-            "name": "国光电器",
-            "family": "趋势",
-            "points": 72,
-            "pending": false,
-            "rank": 3,
-            "source": "zonghe/S2_2",
-            "route": "可复核",
-            "detail": {
-              "score": 13.695203
-            }
-          },
-          {
-            "code": "002045",
-            "name": "国光电器",
-            "family": "趋势",
-            "points": 72,
-            "pending": false,
-            "rank": 2,
-            "source": "zonghe/S2_3",
-            "route": "观察",
-            "detail": {
-              "score": 14.89582
-            }
-          },
-          {
-            "code": "002045",
-            "name": "国光电器",
-            "family": "趋势",
-            "points": 72,
-            "pending": false,
-            "rank": 3,
-            "source": "zonghe/S2_4",
-            "route": "观察",
-            "detail": {
-              "score": 13.695203
-            }
-          },
-          {
-            "code": "002045",
-            "name": "国光电器",
+            "code": "000888",
+            "name": "峨眉山A",
             "family": "HGB",
-            "points": 69,
+            "points": 65,
             "pending": false,
-            "rank": 1,
+            "rank": 3,
             "source": "zonghe/HGB",
             "route": "仅观察",
             "detail": {
-              "score": 0.029019
+              "score": 0.023367
             }
           },
           {
-            "code": "002045",
-            "name": "国光电器",
+            "code": "000888",
+            "name": "峨眉山Ａ",
             "family": "趋势",
             "points": 66,
             "pending": false,
@@ -850,107 +1352,31 @@
       {
         "code": "002368",
         "name": "太极股份",
-        "score": 82,
+        "score": 69,
         "pending": false,
         "families": {
-          "趋势": 72,
-          "HGB": 65
-        },
-        "bonus": 10,
-        "evidence": [
-          {
-            "code": "002368",
-            "name": "太极股份",
-            "family": "趋势",
-            "points": 72,
-            "pending": false,
-            "rank": 2,
-            "source": "zonghe/S2_1",
-            "route": "观察",
-            "detail": {
-              "score": 14.081854
-            }
-          },
-          {
-            "code": "002368",
-            "name": "太极股份",
-            "family": "趋势",
-            "points": 72,
-            "pending": false,
-            "rank": 2,
-            "source": "zonghe/S2_2",
-            "route": "可复核",
-            "detail": {
-              "score": 14.081854
-            }
-          },
-          {
-            "code": "002368",
-            "name": "太极股份",
-            "family": "趋势",
-            "points": 72,
-            "pending": false,
-            "rank": 3,
-            "source": "zonghe/S2_3",
-            "route": "观察",
-            "detail": {
-              "score": 13.898813
-            }
-          },
-          {
-            "code": "002368",
-            "name": "太极股份",
-            "family": "趋势",
-            "points": 72,
-            "pending": false,
-            "rank": 2,
-            "source": "zonghe/S2_4",
-            "route": "观察",
-            "detail": {
-              "score": 14.081854
-            }
-          },
-          {
-            "code": "002368",
-            "name": "太极股份",
-            "family": "HGB",
-            "points": 65,
-            "pending": false,
-            "rank": 2,
-            "source": "zonghe/HGB",
-            "route": "仅观察",
-            "detail": {
-              "score": 0.018444
-            }
-          }
-        ]
-      },
-      {
-        "code": "600428",
-        "name": "中远海特",
-        "score": 70,
-        "pending": false,
-        "families": {
-          "趋势": 70
+          "HGB": 69
         },
         "bonus": 0,
         "evidence": [
           {
-            "code": "600428",
-            "name": "中远海特",
-            "family": "趋势",
-            "points": 70,
+            "code": "002368",
+            "name": "太极股份",
+            "family": "HGB",
+            "points": 69,
             "pending": false,
             "rank": 1,
-            "source": "top/v3",
-            "route": null,
-            "detail": {}
+            "source": "zonghe/HGB",
+            "route": "仅观察",
+            "detail": {
+              "score": 0.034837
+            }
           }
         ]
       },
       {
-        "code": "000586",
-        "name": "汇源通信",
+        "code": "603109",
+        "name": "神驰机电",
         "score": 68,
         "pending": false,
         "families": {
@@ -959,8 +1385,8 @@
         "bonus": 0,
         "evidence": [
           {
-            "code": "000586",
-            "name": "汇源通信",
+            "code": "603109",
+            "name": "神驰机电",
             "family": "趋势",
             "points": 68,
             "pending": false,
@@ -968,14 +1394,14 @@
             "source": "zonghe/S2_3",
             "route": "观察",
             "detail": {
-              "score": 13.440675
+              "score": 10.659215
             }
           }
         ]
       },
       {
-        "code": "002660",
-        "name": "茂硕电源",
+        "code": "603578",
+        "name": "三星新材",
         "score": 68,
         "pending": false,
         "families": {
@@ -984,74 +1410,49 @@
         "bonus": 0,
         "evidence": [
           {
-            "code": "002660",
-            "name": "茂硕电源",
+            "code": "603578",
+            "name": "三星新材",
             "family": "趋势",
             "points": 68,
             "pending": false,
-            "rank": 5,
+            "rank": 4,
             "source": "zonghe/S2_1",
             "route": "观察",
             "detail": {
-              "score": 13.090037
+              "score": 10.911093
             }
           },
           {
-            "code": "002660",
-            "name": "茂硕电源",
+            "code": "603578",
+            "name": "三星新材",
             "family": "趋势",
             "points": 68,
             "pending": false,
-            "rank": 5,
+            "rank": 4,
             "source": "zonghe/S2_2",
             "route": "可复核",
             "detail": {
-              "score": 13.090037
+              "score": 10.911093
             }
           },
           {
-            "code": "002660",
-            "name": "茂硕电源",
+            "code": "603578",
+            "name": "三星新材",
             "family": "趋势",
             "points": 68,
             "pending": false,
-            "rank": 5,
+            "rank": 4,
             "source": "zonghe/S2_4",
             "route": "观察",
             "detail": {
-              "score": 13.090037
+              "score": 10.911093
             }
           }
         ]
       },
       {
-        "code": "603662",
-        "name": "柯力传感",
-        "score": 65,
-        "pending": false,
-        "families": {
-          "HGB": 65
-        },
-        "bonus": 0,
-        "evidence": [
-          {
-            "code": "603662",
-            "name": "柯力传感",
-            "family": "HGB",
-            "points": 65,
-            "pending": false,
-            "rank": 3,
-            "source": "zonghe/HGB",
-            "route": "仅观察",
-            "detail": {
-              "score": 0.017929
-            }
-          }
-        ]
-      },
-      {
-        "code": "001317",
-        "name": "三羊马",
+        "code": "002472",
+        "name": "双环传动",
         "score": 62,
         "pending": false,
         "families": {
@@ -1060,12 +1461,35 @@
         "bonus": 0,
         "evidence": [
           {
-            "code": "001317",
-            "name": "三羊马",
+            "code": "002472",
+            "name": "双环传动",
             "family": "趋势",
             "points": 62,
             "pending": false,
             "rank": 5,
+            "source": "top/v3",
+            "route": null,
+            "detail": {}
+          }
+        ]
+      },
+      {
+        "code": "003021",
+        "name": "兆威机电",
+        "score": 62,
+        "pending": false,
+        "families": {
+          "趋势": 62
+        },
+        "bonus": 0,
+        "evidence": [
+          {
+            "code": "003021",
+            "name": "兆威机电",
+            "family": "趋势",
+            "points": 62,
+            "pending": false,
+            "rank": 4,
             "source": "top/v3",
             "route": null,
             "detail": {}
